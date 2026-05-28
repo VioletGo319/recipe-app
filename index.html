@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#2f7d68" />
+    <meta name="theme-color" content="#8c5d42" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-title" content="期末食谱" />
     <title>期末周食谱小程序</title>
@@ -14,6 +14,10 @@
     <button id="libraryToggle" class="library-fab" type="button" aria-controls="recipeLibrary" aria-expanded="false">
       <span aria-hidden="true">☰</span>
       菜谱库
+    </button>
+    <button id="fridgeToggle" class="fridge-fab" type="button" aria-controls="fridgePanel" aria-expanded="false">
+      <span aria-hidden="true">▣</span>
+      冰箱
     </button>
     <div id="libraryOverlay" class="library-overlay" hidden></div>
 
@@ -30,6 +34,10 @@
         <button class="library-button" type="button" data-open-library>
           <span aria-hidden="true">☰</span>
           打开菜谱库
+        </button>
+        <button class="fridge-button" type="button" data-open-fridge>
+          <span aria-hidden="true">▣</span>
+          管理冰箱食材
         </button>
 
         <section class="panel mode-panel" aria-labelledby="mode-title">
@@ -69,7 +77,7 @@
             <p class="eyebrow">Finals Meal Planner</p>
             <h2>每天两道推荐，照着买、照着做</h2>
             <p class="intro">
-              覆盖中餐、韩餐、日餐、泰餐；繁忙模式优先 20 分钟左右完成，日常模式保留一点仪式感。
+              覆盖中餐、韩餐、日餐、泰餐；加入冰箱食材后，会优先推荐少买菜、能直接消耗库存的组合。
             </p>
           </div>
           <div class="kitchen-visual" aria-hidden="true">
@@ -97,21 +105,44 @@
           <div class="section-heading">
             <div>
               <p class="eyebrow">Next Week</p>
-              <h2 id="shopping-title">下周食材购置</h2>
+              <h2 id="shopping-title">食材购置清单</h2>
             </div>
             <button id="copyListBtn" class="text-button" type="button">复制清单</button>
           </div>
           <div class="shopping-layout">
             <div class="shopping-list" id="shoppingList"></div>
             <div class="prep-notes">
-              <h3>期末周备餐提示</h3>
+              <h3>清单说明</h3>
               <ul>
+                <li>清单按明天到第 7 天的推荐菜自动生成。</li>
+                <li>冰箱里已经添加的食材不会重复列入。</li>
                 <li>周末先洗切葱姜蒜、洋葱、胡萝卜，分盒冷藏。</li>
-                <li>肉类按一餐份量冷冻，前一晚移到冷藏解冻。</li>
-                <li>常备米饭、面条、鸡蛋和冷冻蔬菜，低精力时也能凑成一餐。</li>
               </ul>
             </div>
           </div>
+        </section>
+
+        <section class="section-block checkin-section" aria-labelledby="checkin-title">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Cook Diary</p>
+              <h2 id="checkin-title">做菜打卡</h2>
+            </div>
+          </div>
+          <form id="checkinForm" class="checkin-form">
+            <label class="photo-picker">
+              <input id="checkinPhoto" type="file" accept="image/*" />
+              <span id="photoPickerText">上传今天做的菜</span>
+            </label>
+            <label class="search-box checkin-name">
+              <span aria-hidden="true">⌕</span>
+              <input id="checkinName" type="text" placeholder="菜名，例如 番茄炒蛋" list="recipeNames" />
+            </label>
+            <button class="text-button" type="submit">打卡</button>
+          </form>
+          <datalist id="recipeNames"></datalist>
+          <div class="checkin-stats" id="checkinStats"></div>
+          <div class="checkin-gallery" id="checkinGallery"></div>
         </section>
       </main>
     </div>
@@ -132,6 +163,27 @@
       </label>
       <div class="library-cuisines" data-cuisine-filters></div>
       <div class="recipe-grid" id="recipeGrid"></div>
+    </section>
+
+    <section id="fridgePanel" class="fridge-panel" aria-labelledby="fridge-title" aria-hidden="true">
+      <div class="library-topbar">
+        <div>
+          <p class="eyebrow">Fridge</p>
+          <h2 id="fridge-title">冰箱食材</h2>
+        </div>
+        <button id="fridgeClose" class="icon-button" type="button" aria-label="关闭冰箱" title="关闭冰箱">
+          <span aria-hidden="true">×</span>
+        </button>
+      </div>
+      <form id="fridgeForm" class="fridge-form">
+        <label class="search-box fridge-input">
+          <span aria-hidden="true">＋</span>
+          <input id="fridgeInput" type="text" placeholder="例如 鸡蛋、豆腐、番茄" />
+        </label>
+        <button class="text-button" type="submit">加入</button>
+      </form>
+      <div id="fridgeChips" class="fridge-chips"></div>
+      <p class="fridge-hint">推荐会优先使用冰箱里的食材，食材购置清单会跳过已经有的食材。</p>
     </section>
 
     <template id="recipeCardTemplate">
@@ -159,6 +211,7 @@
       </article>
     </template>
 
+    <script src="howtocook-recipes.js"></script>
     <script src="app.js"></script>
   </body>
 </html>
