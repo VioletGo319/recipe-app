@@ -21,6 +21,10 @@ const categoryMap = {
   vegetable_dish: "中餐",
 };
 
+const excludedCategories = new Set(["condiment", "drink", "semi-finished", "template"]);
+const toolKeywords = ["锅", "锅铲", "筷子", "刀", "砧板", "容器", "模具", "烤箱", "微波炉", "电饭煲", "搅拌工具", "圆碟子", "蒸架"];
+const nonIngredientPatterns = [/支撑.*成年人/, /一般.*人.*食用/, /根据.*情况/, /水量能/, /视就餐者/];
+
 const palette = [
   ["#d97745", "#d9c8b4"],
   ["#8c5d42", "#d9c8b4"],
@@ -110,9 +114,15 @@ function toRecipe(path, index) {
   const heading = markdown.match(/^#\s+(.+?)(?:的做法)?\s*$/m);
   const name = heading?.[1]?.trim() || basename(dirname(path));
   const category = categoryFromPath(path);
+  if (excludedCategories.has(category)) {
+    return null;
+  }
   const rawIngredients = bullets(section(markdown, "必备原料和工具"));
   const measuredIngredients = bullets(section(markdown, "计算"));
-  const ingredients = (measuredIngredients.length ? measuredIngredients : rawIngredients).slice(0, 12);
+  const ingredients = (measuredIngredients.length ? measuredIngredients : rawIngredients)
+    .filter((item) => !toolKeywords.some((keyword) => item.includes(keyword)))
+    .filter((item) => !nonIngredientPatterns.some((pattern) => pattern.test(item)))
+    .slice(0, 12);
   const steps = orderedSteps(section(markdown, "操作")).slice(0, 10);
 
   if (!name || ingredients.length < 2 || steps.length < 2) {
@@ -136,6 +146,7 @@ function toRecipe(path, index) {
     ingredients,
     steps,
     source: "HowToCook",
+    sourceCategory: category,
   };
 }
 

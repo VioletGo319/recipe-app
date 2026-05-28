@@ -31,7 +31,8 @@ window.HOWTOCOOK_RECIPES = [
       "待鱼全部煎好之后，倒入开水、5ml 料酒、姜片，小火转至大火，盖上锅盖、大火煮 10 分钟（水要稍微多一些，后面会蒸发掉一些）",
       "见汤变白后倒入准备好的豆腐，调中火再煮 5 分钟，加入 10g 盐、3g 胡椒粉调味，最后撒上葱花出锅"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "soup"
   },
   {
     "id": "howtocook-65",
@@ -62,7 +63,8 @@ window.HOWTOCOOK_RECIPES = [
       "可选：将混合物倒入冰淇淋模具中",
       "放置冰箱冷冻室（ -18 度） 4 小时以上可取出"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "dessert"
   },
   {
     "id": "howtocook-154",
@@ -101,7 +103,8 @@ window.HOWTOCOOK_RECIPES = [
       "将炒好的免治牛肉浇在热米饭上，放上提前准备好的水波蛋或半熟煎蛋。",
       "（可选）表面撒上 5g 切好的小葱花作装饰。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-133",
@@ -138,7 +141,8 @@ window.HOWTOCOOK_RECIPES = [
       "将整锅材料转移到电饭煲/电炖锅，并加入 250 ml 的水，开启炖肉/慢炖档，设定时间 2-3 个小时",
       "等待完成，开锅检查牛肉软糯，就可以吃了"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-320",
@@ -170,34 +174,8 @@ window.HOWTOCOOK_RECIPES = [
       "重新倒入土豆，翻炒 30 S 后 出锅",
       "土豆盛盘，散上芝麻"
     ],
-    "source": "HowToCook"
-  },
-  {
-    "id": "howtocook-97",
-    "name": "耙耙柑茶",
-    "cuisine": "中餐",
-    "type": "素",
-    "time": 15,
-    "mode": [
-      "busy",
-      "daily"
-    ],
-    "desc": "耙耙柑茶是一款融合了柑橘清甜与茉莉花香的果茶饮品，口感清爽回甘，属于创意调饮，不限于特定菜系。耙耙柑富含维生素 C 与膳食纤维，搭配绿茶饮用能带来清新提神的体验。做法非常简单，新手友好，从泡茶到搅拌全程仅需约 15 分钟即可完成。",
-    "color": [
-      "#d97745",
-      "#d9c8b4"
-    ],
-    "ingredients": [
-      "耙耙柑 1~2 个（200 克以上）",
-      "茉莉绿茶 2~4 克",
-      "冰块 60 克",
-      "1 : 1 蔗糖糖浆 10 克（可选）"
-    ],
-    "steps": [
-      "茉莉绿茶调配（推荐比例=>茶 : 水 : 冰 = 1~2 : 50 : 30）",
-      "正式调配"
-    ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-164",
@@ -235,7 +213,8 @@ window.HOWTOCOOK_RECIPES = [
       "粉条滤水切成小段放入碗中 备用",
       "加入白菜嫩叶，炒匀后将粉条放在菜上方，加盖再煮 **5 分钟**"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-333",
@@ -270,7 +249,8 @@ window.HOWTOCOOK_RECIPES = [
       "开另一小锅将兑好的料汁倒入，小火烧开，放入一半的蒜末，一点点姜丝和小米椒碎。在制作时加了一点点洋葱碎和大蒜，先在锅底倒油，五成热后倒入蒜末、洋葱，稍稍爆香后再加入料汁，加入小米辣煮开",
       "料汁稍微收汁，煮沸后稍等十来秒吧，后直接浇在菜心上，不要特别多，但蒜末还是很给力的不要少蒜"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-11",
@@ -307,40 +287,8 @@ window.HOWTOCOOK_RECIPES = [
       "和上一步并行操作，制作蘸料：",
       "虾出锅，用干净的盘子装好。"
     ],
-    "source": "HowToCook"
-  },
-  {
-    "id": "howtocook-95",
-    "name": "百香果橙子特调",
-    "cuisine": "中餐",
-    "type": "素",
-    "time": 30,
-    "mode": [
-      "daily"
-    ],
-    "desc": "这是一道酸甜清爽的夏日饮品，融合了百香果的热带果香与橙子的鲜甜，搭配茉莉绿茶或苏打气泡水，口感层次分明，冰爽解腻。富含维生素 C，有助增强免疫力和滋润肌肤。包含腌制、泡茶、榨汁等步骤，操作略多但难度适中，新手也能尝试。需提前一天腌制百香果，总耗时约 24 小时，实际动手时间仅 大约 30 分钟。",
-    "color": [
-      "#d9c8b4",
-      "#8c5d42"
-    ],
-    "ingredients": [
-      "基于茉莉绿茶版本准备，一杯分量，约 380 毫升",
-      "橙子 1 个（约 200 克，拳头大小）",
-      "茉莉绿茶茶叶 3~6 克",
-      "开水 150 毫升",
-      "冰块 160 克以上",
-      "腌制百香果部分（因为量小不好配置，这里是两次的分量）",
-      "百香果 3 个",
-      "白砂糖 30 克",
-      "蜂蜜 10 克（如果没有可以用 5 克白砂糖代替）"
-    ],
-    "steps": [
-      "百香果腌制（因为量小不好配置，这里是两次的分量）",
-      "茉莉绿茶调配（推荐比例=>茶 : 水 : 冰 = 1~2 : 50 : 30）",
-      "橙子的处理（可在泡茶期间处理）",
-      "正式调配"
-    ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "aquatic"
   },
   {
     "id": "howtocook-312",
@@ -378,7 +326,8 @@ window.HOWTOCOOK_RECIPES = [
       "放调料，生抽 15 ml，老抽 10 ml，蚝油 10 ml，盐 2 克",
       "放入之前炒好的鸡蛋，翻炒约 15 秒"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-27",
@@ -417,36 +366,8 @@ window.HOWTOCOOK_RECIPES = [
       "大火烧开后，放入老豆腐，豆腐贴在锅边，加入食盐，转小火",
       "小火烧 10-15 分钟，然后大火收点汁，即可出锅"
     ],
-    "source": "HowToCook"
-  },
-  {
-    "id": "howtocook-85",
-    "name": "冰粉",
-    "cuisine": "中餐",
-    "type": "素",
-    "time": 8,
-    "mode": [
-      "busy",
-      "daily"
-    ],
-    "desc": "石凉粉是河南信阳的传统小吃，口感爽滑如果冻，配以薄荷汁或柠檬汁清凉解暑，属于豫菜系。由冰粉籽手工揉搓而成，天然无添加，含有丰富的植物胶质。制作非常简单，对新手友好，全程约需 3 小时，其中 2.5 小时为静置凝固时间，几乎不占用人工。",
-    "color": [
-      "#d97745",
-      "#d9c8b4"
-    ],
-    "ingredients": [
-      "冰粉籽 200g",
-      "凉白开 2000g",
-      "薄荷汁 10ml / 薄荷粉 10g"
-    ],
-    "steps": [
-      "将凉白开倒入盆中；",
-      "将冰粉籽全部用纱布包起来，开口处打结",
-      "将包好的冰粉籽放入凉白开中，在凉白开中用力揉搓 6 分钟",
-      "然后将凉白开放置 2.5 小时，即可成型",
-      "随后将石凉粉用勺子装进准备好的一次性透明塑料杯中，加入 10ml 薄荷汁或者 10g 薄荷粉（柠檬汁、山楂汁、桑椹汁也可），再放入遇水发光冰块，用勺子慢慢搅拌均匀"
-    ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "aquatic"
   },
   {
     "id": "howtocook-343",
@@ -479,41 +400,8 @@ window.HOWTOCOOK_RECIPES = [
       "加入 5g 盐、100ml 饮用水，大火 翻炒 10 秒",
       "关火，盛盘"
     ],
-    "source": "HowToCook"
-  },
-  {
-    "id": "howtocook-98",
-    "name": "菠萝咖啡特调",
-    "cuisine": "中餐",
-    "type": "荤",
-    "time": 10,
-    "mode": [
-      "busy",
-      "daily"
-    ],
-    "desc": "这道特调饮品融合了咖啡的醇香与菠萝的酸甜，气泡清爽、奶盖绵密，口感层次丰富。菠萝富含维生素 C 和膳食纤维，搭配咖啡能提神醒脑。制作难度中等，只需打发奶油并混合液体，全程约 10 分钟即可完成。",
-    "color": [
-      "#8c5d42",
-      "#d9c8b4"
-    ],
-    "ingredients": [
-      "咖啡液 30ml",
-      "菠萝汁 60ml",
-      "冰块 50g",
-      "苏打水 30ml",
-      "奶油 30ml",
-      "牛奶 10ml",
-      "糖 8g",
-      "海盐 0.5g",
-      "朗姆酒 5ml"
-    ],
-    "steps": [
-      "杯子里依次加入冰块，咖啡液，菠萝汁和苏打水",
-      "奶油加糖打发至湿性发泡，加入朗姆酒和牛奶均匀只有流动性",
-      "在第一部混合液上方倒入奶油",
-      "奶油顶面撒上海盐"
-    ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-77",
@@ -551,37 +439,8 @@ window.HOWTOCOOK_RECIPES = [
       "将保留的切碎的新鲜草莓折叠到冰淇淋底座中。将生过的冰淇淋底座转移到冷冻安全容器中。将冷却的草莓糖浆淋在冰淇淋上，然后轻轻地将其旋入混合物中。",
       "盖上冰淇淋并冷冻 **八小时** ，然后舀取和食用。"
     ],
-    "source": "HowToCook"
-  },
-  {
-    "id": "howtocook-59",
-    "name": "草莓酱",
-    "cuisine": "中餐",
-    "type": "素",
-    "time": 18,
-    "mode": [
-      "busy",
-      "daily"
-    ],
-    "desc": "这是一道酸甜可口、果香浓郁的家常果酱，非常适合涂抹面包。草莓富含维生素 C，不过熬煮时糖分较高，可依口味调整。做法非常简单，新手也能轻松搞定，从准备到熬好大约需要两个小时。",
-    "color": [
-      "#d9c8b4",
-      "#8c5d42"
-    ],
-    "ingredients": [
-      "草莓 1200 克",
-      "白糖 400 克 （如需要低糖饮食，可以考虑降低到 200g）"
-    ],
-    "steps": [
-      "草莓洗净去叶",
-      "将草莓切碎放入合适的碗中",
-      "将白糖倒入碗中与草莓搅拌均匀",
-      "碗用保鲜膜覆盖静置 1 小时",
-      "将静置的草莓和糖的混合物倒入不粘锅中开大火烧开",
-      "烧开后转小火不断搅拌直至果酱呈粘稠状关火",
-      "待草莓酱冷却后装入准备好的密封罐中"
-    ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "dessert"
   },
   {
     "id": "howtocook-47",
@@ -617,7 +476,8 @@ window.HOWTOCOOK_RECIPES = [
       "加水直至没过鸡蛋",
       "大火煮开之后，转中小火煮 15 分钟"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "breakfast"
   },
   {
     "id": "howtocook-266",
@@ -652,7 +512,8 @@ window.HOWTOCOOK_RECIPES = [
       "将上一步的 80ml 热面汤全部倒入小碗，搅匀，得到调料碗。",
       "取出计算好的数量的鸡蛋，打入一个小碗。不要加盐！（鸡蛋最终会混合锅里食材的盐味）"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-267",
@@ -688,7 +549,8 @@ window.HOWTOCOOK_RECIPES = [
       "加入食用油，锅热倒出。",
       "倒入处理好的肉，翻炒均匀至变色，倒入碗中备用。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-329",
@@ -717,7 +579,8 @@ window.HOWTOCOOK_RECIPES = [
       "在锅中静置 5 秒后，用锅铲将蛋液从边缘缓慢推向中间",
       "翻炒至鸡蛋大致凝固后关火，装盘"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-330",
@@ -756,7 +619,8 @@ window.HOWTOCOOK_RECIPES = [
       "待锅内的油到 9 成熟，将碗中的茄子倒入锅内用锅铲进行翻炒。",
       "翻炒约 40 秒，将锅铲悬空，与锅平行，把酱油倒入锅铲内。一人约 2.5 锅铲（酱油可以少加，但不可多加，会咸）。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-263",
@@ -795,7 +659,8 @@ window.HOWTOCOOK_RECIPES = [
       "加入准备好的矿泉水，再次翻炒 10 秒，待汤汁浓稠后，关火出锅装盘",
       "撒上葱花即可完成"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-268",
@@ -833,7 +698,8 @@ window.HOWTOCOOK_RECIPES = [
       "最后将葱花放入一起翻炒几下。",
       "关火出锅。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-264",
@@ -868,7 +734,8 @@ window.HOWTOCOOK_RECIPES = [
       "加入酱油和盐，翻炒均匀。",
       "关火，加入葱油，翻炒均匀，乘盘。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-331",
@@ -888,7 +755,6 @@ window.HOWTOCOOK_RECIPES = [
     "ingredients": [
       "青菜 100g * 份数",
       "蒜瓣 2 粒 * 份数",
-      "食用油 10-15ml（覆盖锅底即可）",
       "食盐 2g * 份数",
       "饮用水 70ml * 份数",
       "白糖 5g * 份数"
@@ -903,7 +769,8 @@ window.HOWTOCOOK_RECIPES = [
       "最后加入白糖小火加热 2 分钟，加热时盖上锅盖。",
       "盛盘。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-265",
@@ -932,7 +799,8 @@ window.HOWTOCOOK_RECIPES = [
       "放入 10 克番茄酱、肥牛、加入 2g 食盐，继续翻炒一分钟",
       "起锅"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-242",
@@ -967,7 +835,8 @@ window.HOWTOCOOK_RECIPES = [
       "煲汤容器加入水，炖煮 1.5 小时即可",
       "加入食盐，趁热饮用"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "soup"
   },
   {
     "id": "howtocook-243",
@@ -1002,7 +871,8 @@ window.HOWTOCOOK_RECIPES = [
       "煲汤容器加入水，炖煮 1.5 小时即可",
       "加入食盐，趁热饮用"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "soup"
   },
   {
     "id": "howtocook-22",
@@ -1034,7 +904,8 @@ window.HOWTOCOOK_RECIPES = [
       "往大碗中打入 2 个 鸡蛋，继续搅拌",
       "起锅烧油，倒入碗中蛏子，煎炸至单面金黄后，翻面继续煎炸"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "aquatic"
   },
   {
     "id": "howtocook-344",
@@ -1068,7 +939,8 @@ window.HOWTOCOOK_RECIPES = [
       "倒入豆腐，翻炒，加入盐与鸡精，中火翻炒 1 分钟后倒入 10 ML 水，大火收汁。",
       "出锅前撒上之前计算好的葱花，起锅盛盘。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-19",
@@ -1106,38 +978,8 @@ window.HOWTOCOOK_RECIPES = [
       "放入切好的海参，翻炒 1 分钟",
       "加入 100 ml 的水， 中小火， **等待 5 分钟**"
     ],
-    "source": "HowToCook"
-  },
-  {
-    "id": "howtocook-60",
-    "name": "葱油",
-    "cuisine": "中餐",
-    "type": "素",
-    "time": 30,
-    "mode": [
-      "daily"
-    ],
-    "desc": "葱油是一道提香增鲜的家常调味油，带着浓郁的葱香和开洋的复合鲜味，用来拌馅、凉拌或热菜明油都很适合。主要提供油脂能量，葱姜等辛香料还含有植物活性成分，可辅助去腥开胃。做法简单，对新手友好，一般准备加熬制大约 30 分钟就能完成。",
-    "color": [
-      "#6f594e",
-      "#d9c8b4"
-    ],
-    "ingredients": [
-      "油 200g",
-      "葱 80g",
-      "姜 20g",
-      "料酒 10ml",
-      "洋葱 150g",
-      "开洋 50g"
-    ],
-    "steps": [
-      "开洋泡入 50 度温水中，加入 10ml 料酒去腥，泡 10 分钟后取出沥干水分",
-      "葱，香菜洗净，切成 5cm 长的段，擦干表面水份",
-      "洋葱切成丝，在锅里用热水煮 5 分钟，取出沥干水份",
-      "姜去皮，切成片",
-      "锅里倒入全部油，放入上述预处理好的材料，开中小火炸 20 分钟"
-    ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "aquatic"
   },
   {
     "id": "howtocook-285",
@@ -1175,7 +1017,8 @@ window.HOWTOCOOK_RECIPES = [
       "放入 面条，根据面条包装说明，煮至熟透（通常 **3-8 分钟**，以包装说明为准）。",
       "将 煮好的 面条 捞出，沥干水分，放入碗中。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-18",
@@ -1214,7 +1057,8 @@ window.HOWTOCOOK_RECIPES = [
       "加入 8g 盐，25g 料酒到盆中，带上一次性手套，然后对鱼进行全身按摩 1 分钟，确保鱼身每个部位都均匀涂抹了盐和料酒",
       "按摩好鱼后，在鱼身的每一个刀口中塞入一片姜片，鱼肚子中放入 3 片姜片，腌制 10 分钟（建议不要腌制太久，否则鱼的鲜度降低）"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "aquatic"
   },
   {
     "id": "howtocook-339",
@@ -1249,7 +1093,8 @@ window.HOWTOCOOK_RECIPES = [
       "待两面煎至金黄后，倒入酱料，让每块豆腐都沐浴在酱料中，大火 3 分钟至酱汁浓稠",
       "关火"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-134",
@@ -1287,7 +1132,8 @@ window.HOWTOCOOK_RECIPES = [
       "撒入精盐，用消过毒的干净纱布盖在肉上，再将甜面酱（50 克）、葱（75 克）、红豆腐乳、红酱油、白酱油、姜、蒜等在纱布上抹开，用旺火蒸大约三小时（以蒸烂为准）。",
       "蒸完取出，揭去纱布，扣入盘中，拣去八角，上桌时另带葱段和甜面酱小碟（或将甜面酱抹到肘面上，另带葱段小碟亦可）。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-287",
@@ -1326,7 +1172,8 @@ window.HOWTOCOOK_RECIPES = [
       "用铲子将蛋皮折叠包住米饭，形成椭圆形状",
       "用锅铲轻轻推至盘中，整理外形，可在表面挤上少量番茄酱装饰"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-288",
@@ -1366,7 +1213,8 @@ window.HOWTOCOOK_RECIPES = [
       "翻炒过程中将米饭的块状捣碎、这一步过程会比较长、待米饭全部捣碎再翻炒均匀即可",
       "调至小火、加盐、胡椒粉、生抽"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-50",
@@ -1398,7 +1246,8 @@ window.HOWTOCOOK_RECIPES = [
       "将剩下的鸡蛋液慢慢倒在糍粑表面",
       "用筷子或者勺子为糍粑翻面，来回煎至金黄色后开吃"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "breakfast"
   },
   {
     "id": "howtocook-315",
@@ -1432,7 +1281,8 @@ window.HOWTOCOOK_RECIPES = [
       "加入土豆，煎炸大约 3-4 分钟，以显示金黄色、筷子能轻松扎透为准。",
       "捞出土豆，留下油。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-276",
@@ -1463,65 +1313,8 @@ window.HOWTOCOOK_RECIPES = [
       "根据电饭煲的刻度放水",
       "把电饭煲調較至煲飯模式，等待大約 30 - 45 分鐘"
     ],
-    "source": "HowToCook"
-  },
-  {
-    "id": "howtocook-279",
-    "name": "电饭煲蒸米饭",
-    "cuisine": "中餐",
-    "type": "素",
-    "time": 30,
-    "mode": [
-      "daily"
-    ],
-    "desc": "一道家喻户晓的基础主食，米香纯粹、口感软糯，因水量调节可偏硬或偏润。富含碳水化合物，能快速补充能量，适合搭配各类菜肴。操作极其简单，新手也能轻松上手，从洗米到焖好大约需要四十分钟。",
-    "color": [
-      "#d97745",
-      "#f7f1e9"
-    ],
-    "ingredients": [
-      "一般一个人可以食用 100ml-200ml 的米。",
-      "江南米，米和水放在电饭煲的容器内，食指触及米时，水量能刚好没过食指的第一个指节又第二个指节 1/4 处（即大约 2.6 厘米）。",
-      "北方大米，米和水放在电饭煲的容器内，食指触及米，水量能刚好没过食指的第一个指节（即大约 2 厘米处）。"
-    ],
-    "steps": [
-      "清洗米",
-      "将米和水一起加入电饭煲中。",
-      "连接电饭煲电源，进入加热模式。等待大约 30 分钟。",
-      "待电饭煲自动进入保温模式后。",
-      "将米在电饭煲中闷 10-15 分钟。",
-      "盛出米。"
-    ],
-    "source": "HowToCook"
-  },
-  {
-    "id": "howtocook-84",
-    "name": "冬瓜茶",
-    "cuisine": "中餐",
-    "type": "素",
-    "time": 18,
-    "mode": [
-      "busy",
-      "daily"
-    ],
-    "desc": "冬瓜茶是一款清爽解暑的传统饮品，口感甘甜柔和，带有冬瓜特有的清香，冰镇后风味更佳。冬瓜本身低热量、富含水分，搭配冰糖熬制，能补充能量、生津止渴。制作不复杂，但对新手而言需要一些耐心，全程大约需要 4 到 5 小时。",
-    "color": [
-      "#6f594e",
-      "#d9c8b4"
-    ],
-    "ingredients": [
-      "冬瓜 1000g",
-      "冰糖 300g"
-    ],
-    "steps": [
-      "**准备冬瓜**：将冬瓜去皮，去籽，切成小块（每块不超过 4cm）。",
-      "**加入冰糖**：冬瓜加入冰糖，搅拌均匀，盖上保鲜膜放冰箱冷藏 2 小时以上。",
-      "**煮冬瓜**： 此时冬瓜出了很多水, 倒入锅中 大火煮开，然后转中小火慢慢熬制 1~2 个小时，中途多搅拌防止糊锅。",
-      "**过滤冬瓜茶**：使用过滤网将煮好的冬瓜茶液过滤，取出冬瓜块，只保留茶液。",
-      "**冷却**：将冬瓜茶液放凉后，倒入干净的容器中，放入冰箱冷藏即可。",
-      "**享用**: 熬好的冬瓜茶液是浓缩汁，根据个人喜好添加水或其他饮品，冷热皆宜。"
-    ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-107",
@@ -1561,7 +1354,8 @@ window.HOWTOCOOK_RECIPES = [
       "放入普通铁锅中水烧开后，蒸 15 分钟，盖上锅盖",
       "开盖，取出蒸好的冬瓜酿肉"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-291",
@@ -1603,7 +1397,8 @@ window.HOWTOCOOK_RECIPES = [
       "放入全部的肉片，放入以后不着急饭锅，静置 5 秒后，再翻炒，使所有的肉都裹满食用油。",
       "不断翻炒肉片，待到全部肉片都已经变色，沿锅边均匀淋如准备好的生抽，翻炒均匀。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-188",
@@ -1632,7 +1427,8 @@ window.HOWTOCOOK_RECIPES = [
       "**食材处理**：",
       "**炒制过程**："
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-162",
@@ -1668,7 +1464,8 @@ window.HOWTOCOOK_RECIPES = [
       "加入炒好的蔬菜们和番茄酱继续翻炒，搅拌均匀。",
       "分多次缓缓倒入牛奶，中小火煮 30 分钟，完成。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-231",
@@ -1704,7 +1501,8 @@ window.HOWTOCOOK_RECIPES = [
       "加入姜片和牛肉片，煮至牛肉变色",
       "加入番茄块，煮至番茄变软"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "soup"
   },
   {
     "id": "howtocook-63",
@@ -1735,7 +1533,8 @@ window.HOWTOCOOK_RECIPES = [
       "倒入葱花和芋头，关火翻炒，此时等温度下来，糖就会有反沙的效果",
       "装盘上桌！"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "dessert"
   },
   {
     "id": "howtocook-165",
@@ -1761,8 +1560,7 @@ window.HOWTOCOOK_RECIPES = [
       "姜末 5g",
       "蒜末 5g",
       "白砂糖 2.5g",
-      "土豆或南瓜 150g",
-      "蒸锅用水 1000ml"
+      "土豆或南瓜 150g"
     ],
     "steps": [
       "将五花肉洗净，切成长约 5cm、宽约 3cm、厚度约 0.5cm 的肉片",
@@ -1776,7 +1574,8 @@ window.HOWTOCOOK_RECIPES = [
       "蒸锅中加入 2000ml 清水，开火加热至水面持续冒泡(100°C)",
       "将装好食材的碗放入蒸锅内，盖好锅盖"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-176",
@@ -1814,7 +1613,8 @@ window.HOWTOCOOK_RECIPES = [
       "小火慢炖 40 分钟",
       "大火收汁，看到汤汁冒浓稠鱼眼泡时关火"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-135",
@@ -1856,7 +1656,8 @@ window.HOWTOCOOK_RECIPES = [
       "锅中加入 5ml 食用油，小火煸炒蒜瓣至发黄，下入红油豆瓣酱煸炒出香，下入白糖炒融化，下入花椒碎，加 40ml 清水，不停搅拌至酱汁粘稠。",
       "下入炸好的鸡块、土豆块、青椒片，搅拌均匀后出锅。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-318",
@@ -1893,7 +1694,8 @@ window.HOWTOCOOK_RECIPES = [
       "再加入 5 g 白糖，转大火不断翻炒 1 分钟",
       "把大蒜叶部分切成段，放入锅中，翻炒几下后，关火盖上盖子焖 1 分钟即可"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-4",
@@ -1934,7 +1736,8 @@ window.HOWTOCOOK_RECIPES = [
       "再煎 1 分钟后调中小火，均匀撒上一层盐和黑胡椒",
       "给每只虾滴上一滴生抽"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "aquatic"
   },
   {
     "id": "howtocook-124",
@@ -1977,7 +1780,8 @@ window.HOWTOCOOK_RECIPES = [
       "关火，淋入芝麻油 10g，即可出锅",
       "莴笋去皮切至 1cm 见方的小块，备用；"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-222",
@@ -2010,7 +1814,8 @@ window.HOWTOCOOK_RECIPES = [
       "倒入开水 300ml ，调中火再煮 3-5 分钟",
       "倒入水淀粉，适当搅拌锅中汤汁后，加入 3g 盐、3 g ，最后撒上葱花出锅"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "soup"
   },
   {
     "id": "howtocook-114",
@@ -2052,7 +1857,8 @@ window.HOWTOCOOK_RECIPES = [
       "加入梅头猪肉粒，再大火翻炸 1 分钟。",
       "加入油（1 茶匙）和酱汁，中火加热 3 分钟。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-136",
@@ -2094,7 +1900,8 @@ window.HOWTOCOOK_RECIPES = [
       "牛腩焖到半软之后加入白萝卜继续焖 30 分钟",
       "等到萝卜焖软之后就完成,一锅浓香的萝卜牛腩就完成了"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-81",
@@ -2115,10 +1922,7 @@ window.HOWTOCOOK_RECIPES = [
       "龟苓膏粉 25 克",
       "冷水 120 毫升",
       "开水 500 毫升",
-      "白砂糖 100 克",
-      "小锅",
-      "搅拌工具",
-      "模具或碗"
+      "白砂糖 100 克"
     ],
     "steps": [
       "在锅中倒入龟苓膏粉 25 克与冷水 120 毫升，充分搅拌至无颗粒感。",
@@ -2128,7 +1932,8 @@ window.HOWTOCOOK_RECIPES = [
       "加热至液体变粘稠并开始冒小泡，即可关火。",
       "快速将液体倒入模具中，自然冷却凝固。建议冷藏 1~2 小时后食用，口感更佳。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "dessert"
   },
   {
     "id": "howtocook-191",
@@ -2166,7 +1971,8 @@ window.HOWTOCOOK_RECIPES = [
       "然后加入土豆条，大蒜（不用切，一颗一颗的最好），然后再闷 20 分钟",
       "最后加入酒糟翻炒均匀再加入切好的蒜苗，就可以出锅了"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-144",
@@ -2199,7 +2005,8 @@ window.HOWTOCOOK_RECIPES = [
       "**螺肉猪肉混合馅**：田螺酿的灵魂，螺肉与猪肉 1:1，加紫苏薄荷",
       "**混合馅**：猪肉 + 虾滑混搭，鲜甜与油脂香兼得"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-37",
@@ -2227,45 +2034,8 @@ window.HOWTOCOOK_RECIPES = [
       "将桂圆和红枣加入电饭锅",
       "打开电饭锅煮饭模式，1 小时后粥成"
     ],
-    "source": "HowToCook"
-  },
-  {
-    "id": "howtocook-93",
-    "name": "海边落日",
-    "cuisine": "中餐",
-    "type": "素",
-    "time": 30,
-    "mode": [
-      "daily"
-    ],
-    "desc": "这款鸡尾酒色彩层次分明，底部红石榴糖浆似晚霞，中间橙汁透亮，上层蓝橙酒液如海水，整体呈现海边落日的意境，喝起来酸甜清爽，带朗姆酒香。橙汁和柠檬汁含少量维生素 C，酒精能帮助放松。调酒步骤不复杂，但倒液沿搅拌棒做出分层需要一点耐心，新手跟着做也能成功，准备加调制大约一刻钟搞定。",
-    "color": [
-      "#d97745",
-      "#f7f1e9"
-    ],
-    "ingredients": [
-      "红石榴糖浆 15ml",
-      "橙汁 35~50ml",
-      "苏打水 50ml",
-      "白朗姆 30ml",
-      "蓝橙力娇酒 15ml",
-      "柠檬汁 15ml",
-      "大冰块差不多就行",
-      "柠檬 1 片"
-    ],
-    "steps": [
-      "柠檬洗净切出一片",
-      "选择一个杯子，建议使用容量在 350~400 毫升的透明玻璃杯",
-      "放入大冰块，用搅拌棒搅拌冰杯",
-      "加入红石榴糖浆",
-      "让橙汁沿搅拌棒导入酒杯，到就被一半就行",
-      "轻轻搅拌半圈",
-      "倒入苏打水",
-      "拿出调酒杯，加入白朗姆 + 蓝橙力娇酒 + 柠檬汁 + 冰块。然后 shake，shake",
-      "轻轻倒入酒杯中",
-      "插上柠檬和吸管"
-    ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "breakfast"
   },
   {
     "id": "howtocook-52",
@@ -2301,7 +2071,8 @@ window.HOWTOCOOK_RECIPES = [
       "将剥好的鸡蛋放入调好的酱汁中，表面淋上 5ml 芝麻油并撒上葱花。",
       "放入冰箱**冷藏等待 1 - 2 小时**，让鸡蛋充分入味。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "breakfast"
   },
   {
     "id": "howtocook-296",
@@ -2320,7 +2091,6 @@ window.HOWTOCOOK_RECIPES = [
     "ingredients": [
       "米饭 1 碗 (400g)",
       "鸡蛋 1 颗",
-      "火锅牛肉卷 6 卷 60g",
       "豆芽 1 把 80g",
       "蘑菇 50g",
       "胡萝卜 1/4 根",
@@ -2340,7 +2110,8 @@ window.HOWTOCOOK_RECIPES = [
       "备酱汁",
       "将备好的酱汁倒在摆好盘的碗中"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-349",
@@ -2383,7 +2154,8 @@ window.HOWTOCOOK_RECIPES = [
       "中火烧干汁，加入料酒、葱花 出锅",
       "摆上西蓝花"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-350",
@@ -2419,7 +2191,8 @@ window.HOWTOCOOK_RECIPES = [
       "等待有蒜香飘出，倒入调好的汁，煮沸即可，立马关火。",
       "将锅中的汤汁均匀地**浇**在生菜上。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-261",
@@ -2461,7 +2234,8 @@ window.HOWTOCOOK_RECIPES = [
       "起锅，烧干水分，加 3ml 食用油",
       "手持锅柄，摇晃锅，使食用油充分挂满锅的 2/3"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-180",
@@ -2492,7 +2266,8 @@ window.HOWTOCOOK_RECIPES = [
       "放入腊肠，保持翻炒至腊肠*微微卷边*，注意这里一定要**保持小火**，小到不能小的那种，不然容易糊",
       "放入荷兰豆，转为中大火，翻炒 30s 放入生抽，接着再翻炒 20-30s 即可"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-210",
@@ -2510,7 +2285,6 @@ window.HOWTOCOOK_RECIPES = [
       "#d9c8b4"
     ],
     "ingredients": [
-      "牛肉量 = 份数 * 100 克 （视就餐者胃容量和锅容量酌情增减）",
       "洋葱量 = 份数 * 1/12 个（即 3 人时约切 1/4 ）",
       "菜椒量 = 份数 * 1/12 个（即 3 人时约切 1/4 ）",
       "盐量 = 份数 * 1 克",
@@ -2530,7 +2304,8 @@ window.HOWTOCOOK_RECIPES = [
       "加入盐，再次撒一份黑胡椒粉，翻炒 30 秒，搅拌均匀。",
       "观察洋葱已经变软即可关火，出锅，盛盘。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-337",
@@ -2568,7 +2343,8 @@ window.HOWTOCOOK_RECIPES = [
       "加入鸡精、料酒、香葱翻炒后 30 S， 取出冬瓜到大碗中",
       "锅中剩余汤汁保留，倒入水淀粉，煮开后汤汁浇灌在冬瓜表面"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-171",
@@ -2610,7 +2386,8 @@ window.HOWTOCOOK_RECIPES = [
       "沿锅边淋入 15ml 料酒或黄酒，15ml 生抽，快速翻炒 10 秒。",
       "加入温水（水温约 50-60℃），水量以稍微没过所有鸡翅为准。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-338",
@@ -2650,7 +2427,8 @@ window.HOWTOCOOK_RECIPES = [
       "加入（份数 * 5）g 的油，放入大蒜、葱花，翻炒 15 秒，放入青辣椒块翻炒 30 秒，放入西红柿翻炒 30 秒。",
       "放入炸好的茄块，加水面高度为锅内食材的 0.8 倍。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-15",
@@ -2688,7 +2466,8 @@ window.HOWTOCOOK_RECIPES = [
       "锅里多倒点油，烧至 7 成热（刚刚开始冒烟），下入鱼炸 1 分钟至鱼皮稍稍变硬捞出备用（注意不要一下锅就拨弄鱼，等炸一会再拨弄、翻面），炸鱼的油倒出，锅里留一点底油",
       "将锅里底油烧热，下入五花肉，煸出香味。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "aquatic"
   },
   {
     "id": "howtocook-13",
@@ -2705,7 +2484,6 @@ window.HOWTOCOOK_RECIPES = [
       "#d9c8b4"
     ],
     "ingredients": [
-      "鱼 建议新手以一条中等大小的鲫鱼上手，提前划好花刀，方便成熟（不然鱼背上容易夹生）",
       "姜丝，以正常老姜切 2-3 片，然后片丝即可",
       "蒜瓣 3-4 个，拍碎或者切碎或者切片",
       "干辣椒（依照个人口味）2-3 个，切碎",
@@ -2716,7 +2494,8 @@ window.HOWTOCOOK_RECIPES = [
       "白砂糖 10g",
       "葱 1-2 根，正常就撒葱花",
       "小米椒 1-2，不放也可以，过来人的经验，最多放 2 个，不然辣度过高要菊花残。",
-      "味精，看个人口味，不要放多，5g 即可。"
+      "味精，看个人口味，不要放多，5g 即可。",
+      "蚝油，5g 即可，和味精一个道理"
     ],
     "steps": [
       "姜蒜准备好，切碎",
@@ -2730,7 +2509,8 @@ window.HOWTOCOOK_RECIPES = [
       "然后放入白砂糖，酱油（老抽)",
       "加入冷水，以刚好淹没鱼身为宜，然后调成中火，盖上锅盖，大概 1 分钟后将鱼翻身，继续盖上锅盖"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "aquatic"
   },
   {
     "id": "howtocook-14",
@@ -2768,7 +2548,8 @@ window.HOWTOCOOK_RECIPES = [
       "注：下文所述的鱼身是购买鱼头时所附带的鱼肉。",
       "将鱼头去鳞，清洗鱼头处未被清理干净的内脏。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "aquatic"
   },
   {
     "id": "howtocook-168",
@@ -2809,7 +2590,8 @@ window.HOWTOCOOK_RECIPES = [
       "15 分钟之后，把高压锅的食材倒入炒锅中，开大火收汁，此时可用筷子尝下味道、淡的话可以加 2~3g 盐",
       "大火收汁时长根据锅中的水来算，一般 30 秒即可，多留点也无碍、红烧猪蹄汤也是很下饭的"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-73",
@@ -2845,7 +2627,8 @@ window.HOWTOCOOK_RECIPES = [
       "继续 180 摄氏度烤 8 分钟",
       "取出即可食用"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "dessert"
   },
   {
     "id": "howtocook-280",
@@ -2887,7 +2670,8 @@ window.HOWTOCOOK_RECIPES = [
       "加入磨碎的生姜和大蒜，翻炒 1 分钟",
       "加入切碎的番茄，翻炒至*番茄完全软烂出油*（约 5 分钟）"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-74",
@@ -2925,7 +2709,8 @@ window.HOWTOCOOK_RECIPES = [
       "加入剩余的酥油 20g 和小豆蔻粉 3g，翻炒 2 分钟",
       "在另一个小锅中，用少量酥油将腰果、杏仁片和葡萄干分别炸至*金黄*（约 1 分钟），注意葡萄干会膨胀"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "dessert"
   },
   {
     "id": "howtocook-152",
@@ -2963,7 +2748,8 @@ window.HOWTOCOOK_RECIPES = [
       "加盖中火煮沸，转小火慢顿 30 分钟，慢炖期间，间隔 10 分钟搅拌一次防止粘锅",
       "小火慢炖汤汁剩三分之一的时，调成中火收汁出锅。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-348",
@@ -3000,7 +2786,8 @@ window.HOWTOCOOK_RECIPES = [
       "翻炒约 2 分钟，待青椒表皮出现褶皱时，倒入 `调料 2`。",
       "加大火候继续翻炒 30s 后即可出锅盛入盘中。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-183",
@@ -3033,7 +2820,8 @@ window.HOWTOCOOK_RECIPES = [
       "将 2 汤匙料酒加入锅中。",
       "锅中水烧开后，等待五分钟，随后将猪肘取出，捡出锅中所有配料，更换容器保留所有肉汤备用。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-354",
@@ -3059,7 +2847,8 @@ window.HOWTOCOOK_RECIPES = [
       "加入开水，倒入毛豆、话梅，水煮 20-30 分钟",
       "起锅开吃"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-209",
@@ -3094,7 +2883,8 @@ window.HOWTOCOOK_RECIPES = [
       "放入腌制好的猪瘦肉，翻炒至肉熟变色",
       "放入黄瓜，加入盐 2 克，大火翻炒均匀半分钟，出锅"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-244",
@@ -3129,7 +2919,8 @@ window.HOWTOCOOK_RECIPES = [
       "放入黄瓜片。水再次沸腾以后立马关火，放入盐、鸡精调味即可出锅",
       "装入碗中，再撒上葱花即可"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "soup"
   },
   {
     "id": "howtocook-208",
@@ -3170,7 +2961,8 @@ window.HOWTOCOOK_RECIPES = [
       "放入酱油，炒匀",
       "倒入香菇水或清水，以能淹住鸡肉为准"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-207",
@@ -3212,7 +3004,8 @@ window.HOWTOCOOK_RECIPES = [
       "大火煮沸后转中火，**煮 15 分钟**，直至*所有材料完全软烂*",
       "稍微冷却后，倒入搅拌机中打成*细腻顺滑的泥状*"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-28",
@@ -3246,7 +3039,8 @@ window.HOWTOCOOK_RECIPES = [
       "虾变色后加入黄油，黄油完全融化后倒入调制酱汁，继续翻炒",
       "大火翻炒 15 秒收汁即可装盘"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "aquatic"
   },
   {
     "id": "howtocook-137",
@@ -3285,7 +3079,8 @@ window.HOWTOCOOK_RECIPES = [
       "加入生抽、老抽、蚝油，中火煮 20 分钟",
       "开锅，大火烧汁，端盘"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-118",
@@ -3302,7 +3097,6 @@ window.HOWTOCOOK_RECIPES = [
       "#3a2e27"
     ],
     "ingredients": [
-      "五花肉的用量为 0.5 斤/男人 0.3 斤/女人 （正宗回锅肉使用二刀肉[俗称：臀尖]制作，肉质坚实，肥瘦合适）",
       "小葱 2 棵",
       "生姜 10-40g",
       "青红椒（根据受辣程度选择, 0-30g）*注：不建议使用肉厚的菜椒",
@@ -3324,7 +3118,8 @@ window.HOWTOCOOK_RECIPES = [
       "将煮熟的五花肉捞出放入冷水晾凉",
       "擦干五花肉的水，切成上肥下瘦的 2mm 的薄片（切厚了口感不好，而且很油）"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-262",
@@ -3359,7 +3154,8 @@ window.HOWTOCOOK_RECIPES = [
       "将米饭，火腿，海苔碎，青豆，玉米粒，沙拉酱放入碗中，混合均匀即可",
       "装盘（如果有的话）"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-363",
@@ -3395,7 +3191,8 @@ window.HOWTOCOOK_RECIPES = [
       "开**大火**蒸**5 分钟**，要保持锅中水一直处于沸腾状态，否则要延长时间。每隔**2 分钟**开盖一次释放水蒸气，开盖过晚蛋羹容易变成蜂窝状；开盖太早/频繁蒸的时间需要久一些。",
       "如何判断已经熟了？"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-364",
@@ -3426,7 +3223,8 @@ window.HOWTOCOOK_RECIPES = [
       "**一边用筷子快速搅拌碗中的蛋液，一边将沸水以细流状冲入蛋液中**。确保沸水与蛋液充分混合。",
       "持续搅拌片刻，直至蛋液被完全烫熟，形成均匀的淡黄色蛋花。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-360",
@@ -3463,7 +3261,8 @@ window.HOWTOCOOK_RECIPES = [
       "把 `半熟鸡蛋` 倒入锅中，调入 2g 盐、3ml 生抽，立刻倒入火腿片和辣椒碎（可选）翻炒均匀",
       "关火，盛盘"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-53",
@@ -3497,7 +3296,8 @@ window.HOWTOCOOK_RECIPES = [
       "组装吐司，在两片吐司间加入制作好的鸡蛋酱及培根",
       "四边形吐司切成三角形装盘"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "breakfast"
   },
   {
     "id": "howtocook-252",
@@ -3532,7 +3332,8 @@ window.HOWTOCOOK_RECIPES = [
       "用布盖上面糊，将面糊放置到**温暖的地方**进行发酵，时长为 45 ~ 60 分钟。",
       "最终的面糊应该是表面有很多气泡的且体积明显增大。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-341",
@@ -3569,7 +3370,8 @@ window.HOWTOCOOK_RECIPES = [
       "加入水，水面高度为锅内食材高度的 0.9 倍，并盖上锅盖。",
       "等待，直到锅内水的高度剩余食材高度的 0.1 倍时，开盖，放入蒜，搅拌均匀，关火。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-284",
@@ -3602,7 +3404,8 @@ window.HOWTOCOOK_RECIPES = [
       "用筷子或勺子把裹了面糊的茄片、肉片放入锅中，先煎至两面金黄，再煎**3-6分钟**（**煎的过程中，食用油会变少，可再添加食用油**）",
       "撒盐，翻炒均匀，起锅装盘"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-316",
@@ -3643,7 +3446,8 @@ window.HOWTOCOOK_RECIPES = [
       "加入蚝油、生抽、盐、鸡精、白砂糖、番茄酱",
       "轻轻翻炒至颜色均匀"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-131",
@@ -3679,7 +3483,8 @@ window.HOWTOCOOK_RECIPES = [
       "加入蒜泥",
       "蒜泥变金黄后加入尖椒"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-130",
@@ -3722,7 +3527,8 @@ window.HOWTOCOOK_RECIPES = [
       "加大火力，大火收汁半分钟，加入青红辣椒圈，再煮 10 秒准备起锅",
       "盛到盆里，撒上葱花，可以开动了！"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-156",
@@ -3764,7 +3570,8 @@ window.HOWTOCOOK_RECIPES = [
       "加入糖和盐（如果在炖煮步骤中未添加），翻炒均匀。",
       "翻炒均匀后即可关火，盛盘。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-299",
@@ -3789,35 +3596,8 @@ window.HOWTOCOOK_RECIPES = [
       "盛好米饭，放入玉米粒拌好",
       "放入鲣鱼海苔碎"
     ],
-    "source": "HowToCook"
-  },
-  {
-    "id": "howtocook-57",
-    "name": "简易版炒糖色",
-    "cuisine": "中餐",
-    "type": "荤",
-    "time": 45,
-    "mode": [
-      "daily"
-    ],
-    "desc": "糖色是中餐红烧类菜肴上色的关键技法，火候到位时能带来红亮光泽与独特的焦香风味。主要成分为糖，提供能量，但更多是调和菜肴色泽与口味。这道简易版炒糖色对火候控制有一定要求，新手需多加练习才能避免发苦或发甜，整体制作约需十分钟。",
-    "color": [
-      "#d97745",
-      "#f7f1e9"
-    ],
-    "ingredients": [
-      "`油`：100ml",
-      "`开水`：500ml",
-      "糖：50g（单晶冰糖约 15 块，或等重白砂糖。**基准比例**：每 1000g 肉对应 50g 糖，可根据个人口味增减 10g）"
-    ],
-    "steps": [
-      "开火，并向锅中倒入 100ml 开水",
-      "再向锅中倒入 100ml 油，与第一步间隔越短越好，此时锅为大火中火都可以，着急的话可以大火",
-      "放入冰糖（如果冰糖过于耦合，可以提前敲碎，做到耦合度越低越好）",
-      "调整火力为中火",
-      "开始搅拌"
-    ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-170",
@@ -3860,7 +3640,8 @@ window.HOWTOCOOK_RECIPES = [
       "开中小火后直接加入`五花肉`，不需要放入食用油，每块`五花肉`六个面都煎一下，煎至出油即可",
       "将煎出的油倒出备用，并将`五花肉`推至一边，加入 15g `冰糖`，翻炒至`冰糖`融化；"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-121",
@@ -3898,7 +3679,8 @@ window.HOWTOCOOK_RECIPES = [
       "倒入啤酒，中小火焖 2 分钟",
       "大火收汁盛盘"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-122",
@@ -3935,7 +3717,8 @@ window.HOWTOCOOK_RECIPES = [
       "将热油淋入葱姜碗中",
       "鸡腿蒸好后将其撕碎成鸡丝，不需要特别细，大概 1cm 粗就可以"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-292",
@@ -3963,7 +3746,8 @@ window.HOWTOCOOK_RECIPES = [
       "黄瓜、萝卜 切成小条",
       "将荞麦面、黄瓜、萝卜放入盘子，放上老干妈，搅拌"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-23",
@@ -4000,7 +3784,8 @@ window.HOWTOCOOK_RECIPES = [
       "放点葱段和姜片，建议敲个鸡蛋或在盘底铺肉末",
       "上锅蒸 10-12 分钟"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "aquatic"
   },
   {
     "id": "howtocook-194",
@@ -4042,7 +3827,8 @@ window.HOWTOCOOK_RECIPES = [
       "加热 180 分钟后，捞出牛腱子肉，捞出牛腱子肉，用保鲜膜紧密包裹，放入冰箱冷藏数小时",
       "取出后沿牛肉纹路切片，上桌食用，其他牛腱子肉建议不切片冷藏"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-193",
@@ -4080,7 +3866,8 @@ window.HOWTOCOOK_RECIPES = [
       "大火煮 30 分钟，加入老抽上色，再煮 10 分钟",
       "起锅摆盘"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-178",
@@ -4117,7 +3904,8 @@ window.HOWTOCOOK_RECIPES = [
       "起锅，倒入 15 ml 油，倒入姜、蒜翻炒 30S，加入茭白继续翻炒 30 S",
       "继续加入瘦肉翻炒 60 S，加入 20 ml 水，加入盐、鸡精后翻炒 60S 出锅"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-146",
@@ -4155,7 +3943,8 @@ window.HOWTOCOOK_RECIPES = [
       "待油温再次升高到 150 ℃ - 160 ℃ 时，下入排条复炸至金黄色后捞出。",
       "撒上椒盐粉，搅拌均匀后出锅。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-322",
@@ -4173,7 +3962,6 @@ window.HOWTOCOOK_RECIPES = [
     ],
     "ingredients": [
       "玉米粒（袋装） 350g",
-      "淀粉（在锅里完全能盖住玉米粒表面为准，在 40 - 70g）",
       "椒盐粉 10g",
       "芝麻粒 10g"
     ],
@@ -4189,7 +3977,8 @@ window.HOWTOCOOK_RECIPES = [
       "开灶 - 放锅 - 倒入油 尽量铺满锅底 但不要太多。",
       "油热 8 成，倒入裹上了淀粉的玉米粒。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-17",
@@ -4226,7 +4015,8 @@ window.HOWTOCOOK_RECIPES = [
       "下入调好的酱汁，继续大火煮沸，翻炒虾，至酱汁收汁，加入酒（料酒、啤酒可以放 30g，朗姆酒味道浓郁放 15g 即可。）",
       "在等酱汁稍微收汁，加入香菜翻炒两下，即可出锅。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "aquatic"
   },
   {
     "id": "howtocook-177",
@@ -4261,43 +4051,8 @@ window.HOWTOCOOK_RECIPES = [
       "**蒜蓉及碗汁处理**：",
       "**炒制过程**："
     ],
-    "source": "HowToCook"
-  },
-  {
-    "id": "howtocook-103",
-    "name": "金菲士",
-    "cuisine": "中餐",
-    "type": "素",
-    "time": 8,
-    "mode": [
-      "busy",
-      "daily"
-    ],
-    "desc": "经典金酒鸡尾酒，酸甜适口，气泡激爽。柠檬提供丰富维 C，搭配蔗糖糖浆平衡酸度。制作非常简单，新手只需 5 分钟即可调制完成，适合在家轻松享用。注意饮酒有害健康，请勿过量。",
-    "color": [
-      "#d97745",
-      "#d9c8b4"
-    ],
-    "ingredients": [
-      "金酒 30~40 毫升",
-      "苏打气泡水 1 罐",
-      "柠檬 1 个",
-      "1 : 1 蔗糖糖浆 30~40 克",
-      "冰块 100 克"
-    ],
-    "steps": [
-      "将柠檬对半切（**刀方向垂直于柠檬的头尾连线**），并从其中的一半中切取一片柠檬备用",
-      "再次将柠檬对半切，将得到的 4 角柠檬用压汁器压出柠檬汁置于容器中备用",
-      "选择一个杯子，建议使用容量在 350~400 毫升的透明玻璃杯",
-      "将 100 克冰块放置在杯底",
-      "倒入 30~40 毫升金酒",
-      "倒入 20 毫升柠檬汁（如果喜酸可以加多点或全加）",
-      "倒入 30~40 克蔗糖糖浆",
-      "用勺子搅拌均匀",
-      "将之前准备的一片柠檬放置好",
-      "缓慢沿杯壁注入苏打气泡水直至满杯（不要倒在冰上，避免起泡流失）"
-    ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-357",
@@ -4338,7 +4093,8 @@ window.HOWTOCOOK_RECIPES = [
       "接着加豆瓣酱煎制约几十秒，翻面",
       "生抽、耗油、糖调成汁，轻轻颠锅后即可出锅"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-51",
@@ -4368,42 +4124,8 @@ window.HOWTOCOOK_RECIPES = [
       "将另一片方形吐司片覆盖在上面，并按压轻食机，开机",
       "待轻食机自动停止加热，即可装盘使用"
     ],
-    "source": "HowToCook"
-  },
-  {
-    "id": "howtocook-102",
-    "name": "金汤力",
-    "cuisine": "中餐",
-    "type": "素",
-    "time": 8,
-    "mode": [
-      "busy",
-      "daily"
-    ],
-    "desc": "这是一款经典的金酒鸡尾酒，口感清爽微苦，带有柠檬的明亮酸香与汤力水的细腻气泡，入口轻盈畅快。虽然主要提供水分和少量酒精带来的热量，新鲜柠檬汁能补充维生素 C，帮助提神。做法非常简单，新手也能轻松掌握，预计只需 5 分钟即可完成。",
-    "color": [
-      "#6f594e",
-      "#d9c8b4"
-    ],
-    "ingredients": [
-      "金酒 30~40 毫升",
-      "汤力水气泡水 1 罐",
-      "柠檬 1 个",
-      "冰块 100 克"
-    ],
-    "steps": [
-      "将柠檬对半切（**刀方向垂直于柠檬的头尾连线**），并从其中的一半中切取一片柠檬备用",
-      "再次将柠檬对半切，将得到的 4 角柠檬用压汁器压出柠檬汁置于容器中备用",
-      "选择一个杯子，建议使用容量在 350~400 毫升的透明玻璃杯",
-      "将 100 克冰块放置在杯底",
-      "倒入 30~40 毫升金酒",
-      "倒入 15 毫升柠檬汁（如果喜酸可以加多点或全加）",
-      "用勺子搅拌均匀",
-      "将之前准备的一片柠檬放置好",
-      "缓慢沿杯壁注入汤力水直至满杯（不要倒在冰上，避免起泡流失）",
-      "用勺子轻轻上下提拉将液体搅拌均匀（不要旋转搅拌，避免起泡流失）"
-    ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "breakfast"
   },
   {
     "id": "howtocook-356",
@@ -4435,7 +4157,8 @@ window.HOWTOCOOK_RECIPES = [
       "切蒜成蒜末；将生抽，蚝油，老抽，糖，100ml 水调汁备用。",
       "热锅放油，油热放小米椒、蒜末爆香，先放金针菇，炒软，把煎好的豆腐平铺在金针菇上，倒入#2 配好的料汁，焖 5 分钟，大火收汁。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-240",
@@ -4464,7 +4187,8 @@ window.HOWTOCOOK_RECIPES = [
       "加入味精和食盐并搅拌。",
       "继续加热约 30 秒，关火装盘。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "soup"
   },
   {
     "id": "howtocook-297",
@@ -4495,44 +4219,8 @@ window.HOWTOCOOK_RECIPES = [
       "热锅，加入食用油，放入包好的韭菜盒子，煎至两面金黄，约 3-4 分钟。",
       "盛盘，稍凉后即可享用。"
     ],
-    "source": "HowToCook"
-  },
-  {
-    "id": "howtocook-99",
-    "name": "酒酿醪糟",
-    "cuisine": "中餐",
-    "type": "素",
-    "time": 8,
-    "mode": [
-      "busy",
-      "daily"
-    ],
-    "desc": "这是一道传统中式发酵甜品，口感清甜微醺，带着淡淡的酒香。具有健脾开胃、促进消化的作用。制作过程简单有趣，虽然需要等待发酵，但动手操作并不复杂，非常适合作为发酵入门。预计制作总时长约 2 天，其中实际动手时间仅需 大约 1 小时。",
-    "color": [
-      "#d97745",
-      "#f7f1e9"
-    ],
-    "ingredients": [
-      "糯米 800g（推荐使用圆糯米）",
-      "安琪甜酒曲一包 (8g)（虽然按比例为每 1000g 糯米用 3g，但多放酒曲能提高成功概率）",
-      "清水 720g + 600g（720 克用于蒸饭，后 500g 用于发酵）",
-      "蒸锅（电饭煲即可）",
-      "温度计（可选但推荐）",
-      "干净密封玻璃或陶瓷容器 1 个"
-    ],
-    "steps": [
-      "将 800g 糯米淘洗干净放入电饭煲，加入 720g 清水选择蒸饭模式",
-      "蒸熟后将米饭倒出摊凉，使用干净的工具将其摊至 30°C （用温度计测量为宜，体感温热但不烫手）",
-      "将 8g 安琪甜酒曲用 20ml 温水（约 30°C）化开，均匀撒在糯米饭中，同时翻拌均匀",
-      "向糯米饭中加入 600g 清水帮助酒曲翻拌均匀。静置 2-3 分钟后发现糯米饭吸饱水分。这次加水可以让酒酿首次发酵便汤汁丰富",
-      "用擀面杖在糯米饭中央挖一个小洞（便于出酒）",
-      "将混合好的米饭装入干净容器中，轻轻压平表面，盖上盖子或保鲜膜密封好",
-      "放置于 28 ～ 32°C 环境下发酵 24 ～ 48 小时。发酵期间不可剧烈摇晃或移动",
-      "发酵成功标准为：中间凹槽有透明酒液渗出，整体略带酒香，无异味、不酸败",
-      "发酵结束后可立即冷藏保存（过程中可以加入桂花），每次食用用干净工具取出，可冷藏保存 7 ～ 10 天",
-      "可以继续二次发酵，加入 500ml 清水增加酒酿产量（800g 水以内即可）"
-    ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-238",
@@ -4562,7 +4250,8 @@ window.HOWTOCOOK_RECIPES = [
       "把乳鸽放到高压缩或者瓦罐中、倒入的水要没过乳鸽，放入生姜 20 g，玉米 200 g、菌菇 100 g",
       "时间到了，盛到碗中，加入 3~5g 盐 即可"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "soup"
   },
   {
     "id": "howtocook-64",
@@ -4597,7 +4286,8 @@ window.HOWTOCOOK_RECIPES = [
       "（可选）过滤掉表层的泡泡。这一步可以让椰奶冻口感更好，并且看着也会更棒。",
       "放入冰箱冷藏区，等待 3 小时。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "dessert"
   },
   {
     "id": "howtocook-1",
@@ -4633,7 +4323,8 @@ window.HOWTOCOOK_RECIPES = [
       "将咖喱块放入锅中炒化（10 秒），放入煎好的螃蟹，翻炒均匀",
       "倒入开水 300ml，焖煮 3 分钟。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "aquatic"
   },
   {
     "id": "howtocook-115",
@@ -4668,7 +4359,8 @@ window.HOWTOCOOK_RECIPES = [
       "将香叶、咖喱块投入锅中，盖上锅盖，**待水沸腾后将火调小然后等待直至土豆块以及胡萝卜块炖至软烂（可用筷子确认）**",
       "加入肥牛卷以及牛奶，盖上锅盖再小火煮 2-3 分钟即可出锅（用勺子搅拌食材，注意力度，避免肥牛卷破碎）"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-71",
@@ -4704,7 +4396,8 @@ window.HOWTOCOOK_RECIPES = [
       "将过滤完成的食材倒入蛋挞皮中 液面距离蛋挞皮上沿 0.5 厘米即可不宜过多",
       "截止此步骤 半成品蛋挞的制作已经完成 可直接放入冰箱速冻 12 小时以上保存"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "dessert"
   },
   {
     "id": "howtocook-155",
@@ -4735,7 +4428,8 @@ window.HOWTOCOOK_RECIPES = [
       "将烤盘放入烤箱中层，烤 15-20 分钟",
       "取出烤盘，将鸡翅翻面，再烤 15-20 分钟，直到熟透"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-332",
@@ -4773,7 +4467,8 @@ window.HOWTOCOOK_RECIPES = [
       "将口子微微掰开，倒入第一步准备的酱料",
       "再次将茄子放入烤箱，将烤箱温度设置为 200℃ ，烤制 4-7 分钟"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-70",
@@ -4807,7 +4502,8 @@ window.HOWTOCOOK_RECIPES = [
       "烤箱 220°(425°F)，20 - 25 分钟（本人一般 20 或者 22 分钟）。",
       "放凉之后放入冰箱，最好过夜。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "dessert"
   },
   {
     "id": "howtocook-8",
@@ -4850,7 +4546,8 @@ window.HOWTOCOOK_RECIPES = [
       "烤制鱼",
       "锅中撒上 20ml 食用油，等到油热后，把大葱大蒜八角香叶倒入炒香"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "aquatic"
   },
   {
     "id": "howtocook-250",
@@ -4889,7 +4586,8 @@ window.HOWTOCOOK_RECIPES = [
       "翻炒均匀后，改小火，锅内食物中心挖一个洞，打入 1 个鸡蛋，盖上锅盖，焖 2 分钟",
       "开盖翻炒至第三颗鸡蛋熟透，撒上葱花和胡椒粉，出锅"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-112",
@@ -4925,69 +4623,8 @@ window.HOWTOCOOK_RECIPES = [
       "等到葱结变黄，和姜片一起捞出，转中火继续慢煮可乐鸡翅。",
       "等到可乐呈现挂丝状态，关小火让汁牢牢挂在鸡翅上。出锅，装盘。"
     ],
-    "source": "HowToCook"
-  },
-  {
-    "id": "howtocook-87",
-    "name": "可乐桶",
-    "cuisine": "中餐",
-    "type": "素",
-    "time": 8,
-    "mode": [
-      "busy",
-      "daily"
-    ],
-    "desc": "可乐桶是一款简单易调的休闲鸡尾酒，口感清爽甜润，可乐的气泡和柠檬汁很好地中和了威士忌的烈感，适合聚会场合。主要提供能量，柠檬补充维生素 C。整个调配过程只需 5 分钟即可完成，新手也能轻松上手。",
-    "color": [
-      "#d97745",
-      "#f7f1e9"
-    ],
-    "ingredients": [
-      "威士忌 100 毫升",
-      "可口可乐 500 毫升",
-      "柠檬 1 个",
-      "冰块 300 克"
-    ],
-    "steps": [
-      "将柠檬对半切（**刀方向垂直于柠檬的头尾连线**），并从其中的一半中切取一片柠檬备用",
-      "再次将柠檬对半切，将得到的 4 角柠檬用压汁器压出柠檬汁置于容器中备用",
-      "将挤压过的柠檬置于容器中备用",
-      "选择一个杯子，建议使用容量在大约 1 升的大型玻璃杯或铁皮酒桶",
-      "将冰块和挤压过的柠檬入杯中（可根据个人喜好设计柠檬与冰块的摆放）",
-      "倒入 15 毫升柠檬汁（如果喜酸可以加多点或全加）",
-      "沿杯壁缓慢倒入可口可乐至距离杯口 3/4 处（控制可乐和威士忌的比例约在 5:1 ）",
-      "倒入威士忌直至满杯"
-    ],
-    "source": "HowToCook"
-  },
-  {
-    "id": "howtocook-217",
-    "name": "空气炸锅羊排",
-    "cuisine": "中餐",
-    "type": "荤",
-    "time": 10,
-    "mode": [
-      "busy",
-      "daily"
-    ],
-    "desc": "这道菜做法超级懒人，用空气炸锅能逼出多余油脂，成品外焦里嫩、蒜香浓郁，风味主要取决于羊排本身品质。羊肉富含优质蛋白和铁、锌等微量元素，有助于温补气血、增强体质。烹饪难度适中，新手也能轻松上手，实际动手操作仅需 10 分钟，算上腌制总时长约 40 分钟就能端上餐桌。",
-    "color": [
-      "#d97745",
-      "#d9c8b4"
-    ],
-    "ingredients": [
-      "羊排 1 片约 160g",
-      "黑椒混合牛排调味料 5g",
-      "蒜蓉酱 20g",
-      "黄油 1 小盒 10g 或 烧烤料 20g"
-    ],
-    "steps": [
-      "羊排放入碗中清水洗净血水",
-      "羊排用厨房纸吸干水分，双面抹上黑椒混合调味料、蒜蓉酱，静置腌制 20 分钟",
-      "锡纸碗放上烤架，羊排放在烤架上，撒上罗勒碎，黄油或烧烤料放在羊排上，空气炸锅 180° 10 分钟",
-      "羊排翻面，撒上罗勒碎，黄油（从锡纸碗里舀上来）或烧烤料放在羊排上，空气炸锅 180° 5 分钟（可以视个人喜好加一点时间，这里写的是不会焦的时间）"
-    ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-277",
@@ -5018,7 +4655,8 @@ window.HOWTOCOOK_RECIPES = [
       "**350°F(177°C)** 炸**40 分钟**。最好在米饭上食用",
       "在外观*呈金黄酥脆*后出锅，切块盛盘"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-111",
@@ -5061,7 +4699,8 @@ window.HOWTOCOOK_RECIPES = [
       "炒至油温 8 成热，关火，滤出热油",
       "将热油倒入放辣椒粉的碗中，搅拌，并滤出红油"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-237",
@@ -5099,7 +4738,8 @@ window.HOWTOCOOK_RECIPES = [
       "洗净好红枣、桂圆、栗子、核桃、葡萄干（其中红枣切成小片）、冰糖，倒入锅中，合上锅盖，小火煮 60 分钟。",
       "确认煮出的粥粘稠后即可关火、盛盘、食用。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "soup"
   },
   {
     "id": "howtocook-192",
@@ -5137,7 +4777,8 @@ window.HOWTOCOOK_RECIPES = [
       "根据个人口味喜好加入`豆豉`，最后加入`酱油`，继续翻炒 30s。",
       "出锅，盛盘。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-323",
@@ -5173,33 +4814,8 @@ window.HOWTOCOOK_RECIPES = [
       "四季豆炒熟后加入 2ml 酱油从锅边淋入，然后加入 2g 盐、1g 鸡精、1g 胡椒粉和 0.5g 糖。",
       "将调料翻炒均匀。"
     ],
-    "source": "HowToCook"
-  },
-  {
-    "id": "howtocook-214",
-    "name": "懒人蛋挞",
-    "cuisine": "中餐",
-    "type": "素",
-    "time": 40,
-    "mode": [
-      "daily"
-    ],
-    "desc": "这道甜品利用现成的蛋挞皮和蛋挞液，外皮酥香、内馅嫩滑，带有焦糖斑点，是经典粤式点心中最易上手的版本。主要成分鸡蛋和牛奶提供了优质蛋白质与钙质，适合作为家庭小点心。整个操作只需组装和烘烤，对完全零基础的新手也很友好，从预热烤箱到出炉约需 40 分钟。",
-    "color": [
-      "#8c5d42",
-      "#3a2e27"
-    ],
-    "ingredients": [
-      "蛋挞皮 1 个",
-      "蛋挞液约 10ml，到达挞皮的 4/5 最佳"
-    ],
-    "steps": [
-      "烤箱 200 度，预热 10 分钟",
-      "在烤盘上放上蛋挞皮，蛋挞皮中倒入蛋挞液约 10ml，具体分量需要看蛋挞皮大小，通常倒入 4/5 即可",
-      "将烤盘放入烤箱内，上下火 190 度，烤 10 - 20 分。如果想快速烤出蛋挞液上的焦褐斑点，需要上火更高一些，通常是 200 - 210 度",
-      "蛋挞液烤出焦褐斑点，蛋挞皮完全蓬松冒油即可"
-    ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-294",
@@ -5230,7 +4846,8 @@ window.HOWTOCOOK_RECIPES = [
       "盛入碗中根据个人口味加入白糖并搅拌均匀",
       "吃"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-282",
@@ -5263,7 +4880,8 @@ window.HOWTOCOOK_RECIPES = [
       "用筷子将碗里的面、老干妈、酱油拌均匀",
       "吃"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-173",
@@ -5300,7 +4918,8 @@ window.HOWTOCOOK_RECIPES = [
       "调制灵魂汁子：放入葱、蒜、小米椒，白胡椒粉、生抽、香醋、油泼辣子、花椒油、猪蹄原汤",
       "灵魂汁子，浇给"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-174",
@@ -5340,7 +4959,8 @@ window.HOWTOCOOK_RECIPES = [
       "**炒制**：",
       "**出锅装盘**："
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-281",
@@ -5379,7 +4999,8 @@ window.HOWTOCOOK_RECIPES = [
       "放入 5ml 米醋、 10ml 生抽、450ml 清水一起煮开",
       "水煮开后,放入温水泡好的米粉,继续煮 3 分钟就可以盛盘"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-270",
@@ -5411,7 +5032,8 @@ window.HOWTOCOOK_RECIPES = [
       "大火烙一分钟，打开盖子，将饼翻个面再烙一分钟",
       "重复以上动作，完成饼的烙制"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-359",
@@ -5452,7 +5074,8 @@ window.HOWTOCOOK_RECIPES = [
       "方法 1： 有擀面杖且砸东西不会吵到邻居：用擀面杖的一头在小盆中砸击皮蛋和青椒，至皮蛋与青椒混合（选项）",
       "方法 2：将青椒用手撕开，撕成大约半厘米的条状，用叉子将皮蛋压碎（选项）"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-108",
@@ -5495,7 +5118,8 @@ window.HOWTOCOOK_RECIPES = [
       "关火，加入蒜、姜、白芝麻，翻炒均匀。",
       "放置一夜更加入味。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-26",
@@ -5533,7 +5157,8 @@ window.HOWTOCOOK_RECIPES = [
       "加入“水”（水量尽量和鱼平齐，可以少一点点） 放入 “生抽” “老抽” “娃娃菜”",
       "大火炖 15-20 分钟，汤汁快干时添加 “盐” 即可出锅"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "aquatic"
   },
   {
     "id": "howtocook-247",
@@ -5575,7 +5200,8 @@ window.HOWTOCOOK_RECIPES = [
       "每个剂子用手压成一个直径约 8cm 的圆形面片（中间稍厚）",
       "在面片中央放入约 15g 馅料"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-179",
@@ -5617,7 +5243,8 @@ window.HOWTOCOOK_RECIPES = [
       "起锅，倒入汤汁，30 S 后倒入瘦肉块、凤梨块，充分翻炒后 出锅",
       "摆上芝麻"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-309",
@@ -5656,7 +5283,8 @@ window.HOWTOCOOK_RECIPES = [
       "搅拌均匀，使 白糖 充分溶解，酱汁混合均匀。",
       "将制作好的酱汁均匀淋在 豆腐 块上。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-311",
@@ -5690,7 +5318,8 @@ window.HOWTOCOOK_RECIPES = [
       "将醋，酱油，盐，蚝油和蒜依次倒入碗中搅拌均匀",
       "将香油倒入碗中并均匀搅拌"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-109",
@@ -5727,7 +5356,8 @@ window.HOWTOCOOK_RECIPES = [
       "用凉白开水冲泡鸡胸肉，使鸡胸肉降至室温",
       "顺着鸡胸肉纹理将鸡胸肉撕成细丝"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-310",
@@ -5766,7 +5396,8 @@ window.HOWTOCOOK_RECIPES = [
       "搅拌均匀，使 白糖 充分溶解，酱汁混合均匀。",
       "将制作好的酱汁均匀淋在 金针菇 上。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-306",
@@ -5801,7 +5432,8 @@ window.HOWTOCOOK_RECIPES = [
       "木耳盛出后沥水, 放入上一步碗中。",
       "搅拌充分，端盘。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-308",
@@ -5834,7 +5466,8 @@ window.HOWTOCOOK_RECIPES = [
       "起锅烧油，放入姜片、蒜粒、小米椒煸炒 30-45 S ，倒入莴笋中",
       "搅拌充分，端盘"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-307",
@@ -5867,7 +5500,8 @@ window.HOWTOCOOK_RECIPES = [
       "油麦菜切段，每段不超过 4cm",
       "油麦菜放到一个大点的盆里,倒入上述碗中酱料,充分搅拌均匀."
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-246",
@@ -5908,40 +5542,8 @@ window.HOWTOCOOK_RECIPES = [
       "再加入 10ml 酱油，10ml 醋，5g 白糖，3g 鸡精，3g 盐搅拌均匀。",
       "将调味料倒在凉粉上，然后撒上香菜即可。"
     ],
-    "source": "HowToCook"
-  },
-  {
-    "id": "howtocook-212",
-    "name": "凉皮",
-    "cuisine": "中餐",
-    "type": "素",
-    "time": 40,
-    "mode": [
-      "daily"
-    ],
-    "desc": "凉皮是一道源自陕西的家常小吃，口感筋道爽滑，酸辣开胃，带有浓郁的芝麻酱香。芝麻酱和面筋提供了丰富的植物蛋白与钙质，搭配清脆的黄瓜和绿豆芽，富含维生素和膳食纤维。整体操作难度中等，只需简单煮烫、切丝和调汁，一般初学者也能从容完成。从备料到上桌大约需要 40 分钟，非常适合夏日餐桌。",
-    "color": [
-      "#8c5d42",
-      "#d9c8b4"
-    ],
-    "ingredients": [
-      "凉皮用量为 300 g/人 向下取整。",
-      "芝麻酱的用量为 30 g/人 向下取整。",
-      "黄瓜 100g/人、绿豆芽 50g/人。"
-    ],
-    "steps": [
-      "锅中加入 500ml 水。煮沸。",
-      "将绿豆芽放入锅中，大火煮 60 秒。豆芽捞出，过凉水，放入盘中备用。",
-      "黄瓜切丝放入盘中备用",
-      "将 10g 蒜瓣剥皮、放入蒜臼中加入 1g 盐。锤成蒜泥，加入 10g 自来水。放置备用。",
-      "注：超市购买来的凉皮表面一般会有食用油，可以使用自来水清洗。面筋同样。",
-      "注：清洗面筋之后，请用手将面筋中的大量水分挤出（不需过于用力）。",
-      "准备小碗，加入 3g 盐、2g 鸡精、5g 生抽、1g 老抽、1g 香油、2g 蚝油、香醋 5g、（盐、香醋均可根据个人口味酌量添加，以上数据只是大众口味）。",
-      "以上调料加入 25-35g 温水（据个人咸淡程度），使用筷子将其拌匀、溶解。静置一旁冷却。",
-      "注：以下计量均为一人份，如果有 n 人，请自觉将计量乘以 n",
-      "拿出小碗，将准备好的芝麻酱放入其中。"
-    ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-110",
@@ -5984,7 +5586,8 @@ window.HOWTOCOOK_RECIPES = [
       "倒入 1 罐啤酒(330ml)，再次烧开",
       "牛腱子放入锅中焯水 2-3 分钟，捞出并用热水冲洗干净表面的浮沫"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-235",
@@ -6027,7 +5630,8 @@ window.HOWTOCOOK_RECIPES = [
       "加入牛肉、马铃薯丁，翻炒均匀",
       "加水没过食材，中火烹制 1 小时"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "soup"
   },
   {
     "id": "howtocook-181",
@@ -6066,7 +5670,8 @@ window.HOWTOCOOK_RECIPES = [
       "再开火，中火，高压锅上汽再炖 10 分钟，普通锅盖盖再炖 20 分钟",
       "关火，盛盘"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-289",
@@ -6097,7 +5702,8 @@ window.HOWTOCOOK_RECIPES = [
       "下剩下的配料包，如酸笋，豆皮（这部分配料不适合被汤泡太久）",
       "享用美食"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-302",
@@ -6118,7 +5724,6 @@ window.HOWTOCOOK_RECIPES = [
       "半干荞麦面 100g",
       "娃娃菜 8 片（共 150g）",
       "生菜 6 片（共 80g）",
-      "火锅底料 25g",
       "花生酱 15g",
       "全脂牛奶 150ml",
       "生抽 6ml",
@@ -6134,7 +5739,8 @@ window.HOWTOCOOK_RECIPES = [
       "加入生菜，再煮 2 分钟",
       "加入醋、花椒油，关火，直接端着小锅开吃。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-206",
@@ -6155,8 +5761,7 @@ window.HOWTOCOOK_RECIPES = [
       "无骨肉共需 430 克，其中猪肉、牛肉、鸡肉、鱼丸、火腿肠的比例按自己喜好分配即可",
       "干豆腐 152 克",
       "北京麻辣方便面 1 袋",
-      "干辣椒 5 克",
-      "麻辣香锅调料 110 克"
+      "干辣椒 5 克"
     ],
     "steps": [
       "烧开一锅水（水量能没过第 2-4 步中的食材即可）。",
@@ -6170,7 +5775,8 @@ window.HOWTOCOOK_RECIPES = [
       "放入焯过的无骨肉，翻炒 3 分钟。",
       "放入煮过的北京麻辣方便面，用筷子翻动 1 分钟。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-205",
@@ -6210,7 +5816,8 @@ window.HOWTOCOOK_RECIPES = [
       "调成中火，放入肉糜，翻炒大约 1 分钟，肉炒变色",
       "调成小火，放入豆腐，将剩下的食盐、味极鲜酱油酱油均匀的洒在豆腐上"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-301",
@@ -6245,7 +5852,8 @@ window.HOWTOCOOK_RECIPES = [
       "筷子搅拌均匀",
       "一道简单即省钱的懒人麻油拌面就完成啦"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-72",
@@ -6278,7 +5886,8 @@ window.HOWTOCOOK_RECIPES = [
       "预热烤箱至 150℃，将小面团放入烤箱中，烘烤 20 分钟。",
       "微微放凉即可食用"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "dessert"
   },
   {
     "id": "howtocook-184",
@@ -6318,7 +5927,8 @@ window.HOWTOCOOK_RECIPES = [
       "中小火煮约 5 分钟，直至粉丝**完全吸收汤汁**、呈现微微收干状态",
       "依据口味可撒入小葱末，关火装盘"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-145",
@@ -6359,7 +5969,8 @@ window.HOWTOCOOK_RECIPES = [
       "中火蒸 45 分钟",
       "拿个盘子倒盖在五花肉大碗中，将五花肉倒在盘子中"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-45",
@@ -6388,7 +5999,8 @@ window.HOWTOCOOK_RECIPES = [
       "黄油一融化，就快速翻动蛋液，将其打碎成细密状，在蛋液大体凝固前关火",
       "加入牛奶搅拌 15 秒，至炒蛋湿润绵密，装盘"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "breakfast"
   },
   {
     "id": "howtocook-233",
@@ -6405,7 +6017,6 @@ window.HOWTOCOOK_RECIPES = [
       "#8c5d42"
     ],
     "ingredients": [
-      "一般一个人可以食用 60ml-110ml 的米。",
       "水的体积是米饭的体积的 9-12 倍。",
       "一碗容量是 500ml。",
       "中断大火加热的最晚时间 T1：1.5  分钟/500ml * 水体积",
@@ -6421,7 +6032,8 @@ window.HOWTOCOOK_RECIPES = [
       "在 T1 之前将火关小。**如果忘记此步骤，水可能会漫出而熄灭火焰。非常危险！**",
       "加热到 Tr。在 Tr 时关闭火源。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "soup"
   },
   {
     "id": "howtocook-80",
@@ -6456,34 +6068,8 @@ window.HOWTOCOOK_RECIPES = [
       "打蛋器高速，打发蛋白至*粗大气泡的状态*，加入 50g 赤藓糖醇",
       "打蛋器中低速，打发蛋白至*干性发泡*的状态（提起打蛋器头，有短小直立的尖角；倒扣容器，蛋白可粘住容器不掉下来）"
     ],
-    "source": "HowToCook"
-  },
-  {
-    "id": "howtocook-89",
-    "name": "奶茶",
-    "cuisine": "中餐",
-    "type": "素",
-    "time": 30,
-    "mode": [
-      "daily"
-    ],
-    "desc": "这是一道用红茶和奶粉轻松调制的家常饮品，茶香与奶香交融，口感顺滑温暖。红茶中的茶多酚搭配牛奶的蛋白质和钙质，既能提神又补充日常营养。做法非常简单，新手也能一次成功，仅需大约半 小时就能喝上自制奶茶。",
-    "color": [
-      "#d9c8b4",
-      "#8c5d42"
-    ],
-    "ingredients": [
-      "袋泡红茶 2 包（约 4g）",
-      "奶粉 11-12g",
-      "砂糖 5-7g"
-    ],
-    "steps": [
-      "取袋泡红茶 2 包放入杯中，加入 180-200mL **沸水**。",
-      "**等待 20 - 30 分钟**。",
-      "称取 11-12g 奶粉和 5-7g 砂糖，分别加入前一步骤得到的液体中。",
-      "搅拌均匀即可饮用。"
-    ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "dessert"
   },
   {
     "id": "howtocook-120",
@@ -6521,7 +6107,8 @@ window.HOWTOCOOK_RECIPES = [
       "**小火**",
       "分四次加入牛奶，每次搅拌 5 秒后再加下一次"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-223",
@@ -6557,7 +6144,8 @@ window.HOWTOCOOK_RECIPES = [
       "倒入淡奶油继续加热 1 分钟，加入盐和黑胡椒调味。",
       "熄火后可用料理机打成细腻浓汤（可选）。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "soup"
   },
   {
     "id": "howtocook-169",
@@ -6584,9 +6172,9 @@ window.HOWTOCOOK_RECIPES = [
       "白砂糖：30g",
       "老抽：15ml",
       "料酒：总量 30ml（其中 20ml 用于前期焯水去腥，10ml 用于后期炖煮提鲜）",
-      "凉水：没过食材的量即可，看锅大小准备",
-      "开水：没过食材的量即可，看锅大小准备",
-      "香叶：4 片"
+      "香叶：4 片",
+      "八角：3 个",
+      "盐：2-3g"
     ],
     "steps": [
       "`猪五花肉`先不切小块，切成能放入锅中的大块（约 5–6cm 宽）即可",
@@ -6600,37 +6188,8 @@ window.HOWTOCOOK_RECIPES = [
       "将焯过水的五花肉捞出，稍微放凉（不烫手即可），切成边长约 **3cm × 3cm × 3cm** 的正方体块（焯水后肉质收紧，此时切块比生肉时更容易且成品大小更均匀。3cm 切块最终成品约为 2.5cm，是最适宜入口且容易烧透的尺寸）",
       "另起锅炒[糖色](./../../condiment/简易版炒糖色.md)，注意：**在此菜谱中，请采用其中提到的\"操作 2\"来制作**，即在糖液起密集小泡时，迅速将 **B包**（生姜、葱白、蒜、花椒、八角、香叶）倒入锅中爆香。"
     ],
-    "source": "HowToCook"
-  },
-  {
-    "id": "howtocook-91",
-    "name": "柠檬水",
-    "cuisine": "中餐",
-    "type": "素",
-    "time": 18,
-    "mode": [
-      "busy",
-      "daily"
-    ],
-    "desc": "这道饮品以新鲜柠檬为主角，搭配果蜜调和，酸甜平衡，冰镇后更感清凉解暑。柠檬富含维生素 C，经常饮用有助于补充营养、提神美白。制作步骤极简，只需捶打、加料、摇晃，新手也能在三五分钟内完成。",
-    "color": [
-      "#d97745",
-      "#d9c8b4"
-    ],
-    "ingredients": [
-      "柠檬 40~45 克",
-      "果蜜 40~45 克",
-      "冰几块（可选）"
-    ],
-    "steps": [
-      "称 40~45 克柠檬，放入雪克杯中",
-      "雪克杯盖盖子锤大约 10 次",
-      "加入果蜜 40~45 克",
-      "补水",
-      "摇晃均匀",
-      "最后根据喜好加冰"
-    ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-43",
@@ -6664,7 +6223,8 @@ window.HOWTOCOOK_RECIPES = [
       "热锅，锅内放一层底油，油热后煎鸡蛋，每面煎 20s，考虑调底味（3g 椒盐，可选）",
       "关火，装盘"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "breakfast"
   },
   {
     "id": "howtocook-157",
@@ -6704,39 +6264,8 @@ window.HOWTOCOOK_RECIPES = [
       "单面煎制 1.5 分钟（这个时间适用于 2-3cm 厚大约的牛排。如果您的牛排更薄，考虑将这个时间缩短为 1 分钟。如果您的牛排更厚，考虑将这个时间增加至 2-2.5 分钟。）",
       "翻面，再煎制 1.5 分钟。"
     ],
-    "source": "HowToCook"
-  },
-  {
-    "id": "howtocook-94",
-    "name": "牛油果拉西",
-    "cuisine": "中餐",
-    "type": "荤",
-    "time": 8,
-    "mode": [
-      "busy",
-      "daily"
-    ],
-    "desc": "这是一款融合了印度传统酸奶饮品“拉西”的创新饮品，口感绵密顺滑、清甜不腻，特别适合作为早餐或午后提神饮品。牛油果富含单不饱和脂肪酸与膳食纤维，搭配酸奶的优质蛋白和益生菌，一杯便能提供持久饱腹感。制作极为简单，新手也能零失败，从备料到享用只需 大约 5 分钟。",
-    "color": [
-      "#8c5d42",
-      "#3a2e27"
-    ],
-    "ingredients": [
-      "原味酸奶 120 ml",
-      "熟透的牛油果 1 个",
-      "蜂蜜 1 汤匙（可根据口味增减）",
-      "冷牛奶 60 ml",
-      "小豆蔻粉 1 撮（可选）"
-    ],
-    "steps": [
-      "将牛油果对半切开，去核，剥去外皮，将果肉切成小块备用。",
-      "在搅拌机中加入 120ml 原味酸奶、切好的牛油果块、1 汤匙蜂蜜以及 60ml 冷牛奶。",
-      "（可选）加入一小撮小豆蔻粉以增加独特风味。",
-      "启动搅拌机，**搅拌大约 1 分钟**直至液体变得完全顺滑和浓郁。",
-      "将打好的饮品倒入杯中。",
-      "（可选）在表面放上几片薄荷叶或撒上 5g 切碎的坚果作为装饰。"
-    ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-226",
@@ -6763,7 +6292,8 @@ window.HOWTOCOOK_RECIPES = [
       "炒锅倒入冷水 700ml 和排骨一起加热至煮沸，关火捞出排骨",
       "苦瓜中间切为两半，清除干净内部的种子和苦瓜瓤，切为 0.5 ± 0.3 cm 的苦瓜条，洗净"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "soup"
   },
   {
     "id": "howtocook-225",
@@ -6799,7 +6329,8 @@ window.HOWTOCOOK_RECIPES = [
       "**炖煮过程**：",
       "**调味与出锅**："
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "soup"
   },
   {
     "id": "howtocook-257",
@@ -6836,7 +6367,8 @@ window.HOWTOCOOK_RECIPES = [
       "因为是比较湿的面团，所以粘上干面粉后才没那么粘手，不用揉太多次，面团表面稍微光滑一点就可以了",
       "用手拉扯，或者擀面杖擀平，也不一定非得擀圆，只要厚度均匀，烤箱放得进去就好"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-334",
@@ -6871,7 +6403,8 @@ window.HOWTOCOOK_RECIPES = [
       "将生抽、白砂糖、醋、香油、辣椒油调成酱汁，淋上去。",
       "最后可选撒上花生碎、葱花、香菜。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-232",
@@ -6913,7 +6446,8 @@ window.HOWTOCOOK_RECIPES = [
       "主料 - 使用电饭锅煮粥模式煮熟",
       "配料 - 待主料煮熟后，生菜单独过一次热水，并与其余配料一同开盖加入主料中搅拌均匀"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "soup"
   },
   {
     "id": "howtocook-117",
@@ -6951,7 +6485,8 @@ window.HOWTOCOOK_RECIPES = [
       "倒入啤酒，没过鸭肉，加入盐、鸡精，然后中火将鸭子烧 30 分钟（牙口不好的话可以再多烧 5 分钟）。",
       "出锅盛盘，上桌食用。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-347",
@@ -6968,9 +6503,6 @@ window.HOWTOCOOK_RECIPES = [
       "#8c5d42"
     ],
     "ingredients": [
-      "根据锅的类型决策不同量的油",
-      "不粘锅:油汇聚成滴后要散布在茄子的面积",
-      "铁锅:摊开后油可以刚好覆盖锅底",
       "1 个长的上小下大的茄子（注意不要使用浙茄和圆茄）",
       "1 份蒲烧汁",
       "20 ml 蜂蜜",
@@ -6990,7 +6522,8 @@ window.HOWTOCOOK_RECIPES = [
       "把剩下的蒲烧汁浇在茄子上",
       "出锅，一份茄子烧蒲烧汁就烧好了"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-66",
@@ -7008,10 +6541,6 @@ window.HOWTOCOOK_RECIPES = [
       "#d9c8b4"
     ],
     "ingredients": [
-      "烤箱（电饭锅可替代，但大多情况下由于锅胆材质问题易失败）",
-      "打蛋器（电动最好，手动费力且有一定失败概率）或筷子（非常不推荐）",
-      "铝合金阳极模具（千万不能选不沾模具，常用尺寸为 6 寸或 8 寸）",
-      "刮刀（用于翻拌蛋糕糊）",
       "鸡蛋",
       "白糖",
       "牛奶（或水）",
@@ -7031,41 +6560,8 @@ window.HOWTOCOOK_RECIPES = [
       "将配方中**全部的低筋面粉**过筛，加入上述乳化液中。用刮刀以”Z 字形”划拌至没有明显干粉即可（此时面糊可能会有些粗糙，属于正常现象）",
       "将分离好的**全部蛋黄**加入碗中，继续用刮刀”Z 字形”划拌"
     ],
-    "source": "HowToCook"
-  },
-  {
-    "id": "howtocook-88",
-    "name": "奇异果菠菜特调",
-    "cuisine": "中餐",
-    "type": "素",
-    "time": 10,
-    "mode": [
-      "busy",
-      "daily"
-    ],
-    "desc": "这是一道清爽健康的果蔬特饮，口感酸甜细腻，带有奇异果与苹果的天然果香，菠菜味清淡不抢。富含维生素 C 和膳食纤维，有助于促进消化。制作非常简单，新手也能一次成功，全程预计只需 10 分钟。",
-    "color": [
-      "#8c5d42",
-      "#3a2e27"
-    ],
-    "ingredients": [
-      "饮用水 700ml",
-      "奇异果 2 个",
-      "苹果 1/2 个",
-      "菠菜叶 4 叶",
-      "白砂糖 12 克"
-    ],
-    "steps": [
-      "将猕猴桃切成两半，每半再分四份小块",
-      "将苹果切丁",
-      "将菠菜叶去梗，只留叶子部分",
-      "将菠菜切碎",
-      "一起倒入榨汁机搅拌杯",
-      "注水",
-      "加入白砂糖",
-      "启动搅拌机，搅拌约 4 个 15 秒（每 15 秒停下看状态）"
-    ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "dessert"
   },
   {
     "id": "howtocook-305",
@@ -7099,7 +6595,8 @@ window.HOWTOCOOK_RECIPES = [
       "将调好的麻酱汁均匀淋在白菜叶上，用手轻轻抓拌，使每片菜叶都裹上酱汁",
       "撒上熟白芝麻，装盘即可食用；若时间充裕，可**静置 5 分钟**待其入味后再食用"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-211",
@@ -7128,7 +6625,8 @@ window.HOWTOCOOK_RECIPES = [
       "关火，夹出腊肠及娃娃菜",
       "娃娃菜切段、腊肠切片，装盘"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-340",
@@ -7164,7 +6662,8 @@ window.HOWTOCOOK_RECIPES = [
       "装盘",
       "开吃"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-197",
@@ -7206,7 +6705,8 @@ window.HOWTOCOOK_RECIPES = [
       "碗中加入生抽 15ml、老抽 5ml、清水 100ml，搅拌均匀",
       "可选加入淀粉 5g，使汤汁更浓稠"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-196",
@@ -7243,7 +6743,8 @@ window.HOWTOCOOK_RECIPES = [
       "转 8 成油温加入青椒，大火煸炒出锅气（有白烟冒出），反复均匀翻炒 1 分钟上色，最后在锅周围倒入水淀粉转 4 成火勾芡。",
       "在外观*呈粘稠状态*后关火，盛盘"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-327",
@@ -7279,7 +6780,8 @@ window.HOWTOCOOK_RECIPES = [
       "加入 3 g 盐，继续翻炒均匀。",
       "沿锅边淋入 50 ml 饮用水，盖上锅盖，焖 **1 分钟**，帮助花菜完全熟透入味。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-151",
@@ -7309,7 +6811,8 @@ window.HOWTOCOOK_RECIPES = [
       "**食材处理**：",
       "**炒制过程**："
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-10",
@@ -7346,37 +6849,8 @@ window.HOWTOCOOK_RECIPES = [
       "鱼身浇上 15ml 蒸鱼豉油",
       "鱼身重新撒上姜和葱丝，锅内加上 10ml 食用油并烧热，将食用油淋至鱼身即可出菜"
     ],
-    "source": "HowToCook"
-  },
-  {
-    "id": "howtocook-328",
-    "name": "清蒸南瓜",
-    "cuisine": "中餐",
-    "type": "素",
-    "time": 20,
-    "mode": [
-      "busy",
-      "daily"
-    ],
-    "desc": "一道原汁原味的家常蒸菜，最大程度保留南瓜的天然甜味与营养，口感软糯香甜，既可当甜点也可作主食。南瓜富含β-胡萝卜素和膳食纤维，有益视力与肠胃健康。制作极其简单，新手也能轻松搞定，从切配到出锅仅需 15-20 分钟。",
-    "color": [
-      "#8c5d42",
-      "#3a2e27"
-    ],
-    "ingredients": [
-      "南瓜 300 g",
-      "饮用水 1000 ml （用于蒸锅）"
-    ],
-    "steps": [
-      "将 南瓜 外皮洗净，去除瓜瓤和籽。",
-      "将 南瓜 切成厚度大约 2 cm 的片，备用。",
-      "在 蒸锅 的锅中加入 1000 ml 饮用水。",
-      "将切好的 南瓜 片均匀摆放在盘中。",
-      "待蒸锅中的水烧开后，将装有 南瓜 的盘子放入蒸锅中。",
-      "盖上锅盖，保持大火蒸 **15-20 分钟**，直至南瓜变软，可以用筷子轻松穿透。",
-      "关火，小心取出盘子。"
-    ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "aquatic"
   },
   {
     "id": "howtocook-9",
@@ -7409,7 +6883,8 @@ window.HOWTOCOOK_RECIPES = [
       "停火，用右手拿着抹布掀开烫锅盖，每个放 5ml 酱油。",
       "盛盘。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "aquatic"
   },
   {
     "id": "howtocook-272",
@@ -7447,7 +6922,8 @@ window.HOWTOCOOK_RECIPES = [
       "加入萝卜干，肉末，酸豆角，葱花",
       "拌均匀后开吃"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-259",
@@ -7481,7 +6957,8 @@ window.HOWTOCOOK_RECIPES = [
       "**不断翻动**所有食材 **10 分钟**，防止食材粘锅",
       "关火"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-258",
@@ -7517,7 +6994,8 @@ window.HOWTOCOOK_RECIPES = [
       "加入洋葱，**快速翻炒**至洋葱*变透明状*",
       "加入土豆，保持翻炒至土豆*变软*（可以用筷子确认）"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-175",
@@ -7547,7 +7025,8 @@ window.HOWTOCOOK_RECIPES = [
       "将调好味的猪肉末铺在盘子里，肉末中间用勺子挖一个洞，往洞中打入 1 个鸡蛋。",
       "锅中加水至 1/4 高度，水烧开后，将盘子放入锅中，盖上锅盖，蒸 15 分钟。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-283",
@@ -7585,7 +7064,8 @@ window.HOWTOCOOK_RECIPES = [
       "关火，将肉蛋盖到米饭上",
       "安全检查，开始食用盖饭"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-16",
@@ -7623,7 +7103,8 @@ window.HOWTOCOOK_RECIPES = [
       "加螃蟹、土豆、啤酒和清水，烧开转小火炖 12 分钟",
       "放年糕和青红椒，开大火收汁到汤汁可以附着在物品表面，最后撒白胡椒粉"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "aquatic"
   },
   {
     "id": "howtocook-141",
@@ -7665,36 +7146,8 @@ window.HOWTOCOOK_RECIPES = [
       "浓香模式压 40 分钟。",
       "到时间后放气开盖。加入血肠和枸杞，盖上锅盖焖二分钟即可，血肠是熟的，不需再加热。"
     ],
-    "source": "HowToCook"
-  },
-  {
-    "id": "howtocook-96",
-    "name": "砂糖椰子冰沙",
-    "cuisine": "中餐",
-    "type": "素",
-    "time": 30,
-    "mode": [
-      "daily"
-    ],
-    "desc": "砂糖椰子冰沙是一道极具热带风情的快手冷饮，清甜的椰香融合粗粒黄糖的焦香，口感绵密冰爽。椰子水富含天然电解质与矿物质，能快速补充水分，咖啡调糖增添碳水能量。制作门槛极低，只要提前将椰汁冻硬，敲打成沙即可，对新手毫无压力。从冷冻到出品需提前准备 10 小时以上，但动手操作仅需几分钟，很适合作为悠闲的午后冰品。",
-    "color": [
-      "#6f594e",
-      "#d9c8b4"
-    ],
-    "ingredients": [
-      "瓶装椰子汁 500ml",
-      "咖啡调糖 10g（两包太古咖啡调糖）",
-      "坚果碎（可选）"
-    ],
-    "steps": [
-      "500ml 瓶装椰汁倒掉 200ml，立刻拧紧瓶盖。",
-      "将这瓶椰汁放入冰箱冷冻区并冷冻 10 小时以上。",
-      "将这瓶椰汁取出，若确认瓶中椰汁已彻底冻结，则在墙角、椅背、桌角等坚硬表面上用力抽打。（请务必确认表面不会因此受到损伤）",
-      "当抽打到冻结椰汁变成冰沙状态，打开瓶盖倒出冰沙。",
-      "在冰沙表面均匀撒上咖啡调糖或坚果碎。",
-      "完成"
-    ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-132",
@@ -7732,7 +7185,8 @@ window.HOWTOCOOK_RECIPES = [
       "下入葱姜蒜爆香，先下蒜苔炒至断生，再下入木耳葱头，加入生抽，花椒粉，翻炒几下将之前炸好的肉片下入翻炒",
       "加 10g 的盐，起锅前加 10ml 的醋和鸡精，起锅装盘。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-358",
@@ -7774,7 +7228,8 @@ window.HOWTOCOOK_RECIPES = [
       "加入热水（水面刚刚漫过菜），盖上锅盖熬至土豆*变软*（可以用筷子确认）；",
       "加入西红柿块，加入盐，生抽，蚝油，五香粉，辣椒，熬至西红柿成汁（注意搅拌，防止糊锅）；"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-295",
@@ -7813,7 +7268,8 @@ window.HOWTOCOOK_RECIPES = [
       "炒锅中倒入食用油，同时放入花椒、八角、桂皮、香叶（如使用），小火炸出香味后捞出香料",
       "待油温升至七成热（微微冒烟）时，迅速均匀地泼在碗中的干辣椒面上，听到“滋啦”声即可"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-116",
@@ -7850,7 +7306,8 @@ window.HOWTOCOOK_RECIPES = [
       "商芝入沸水锅中煮软捞出，去除老茎、杂质，淘洗干净，切成 3 cm 长的段，放入碗中,加酱油（5 克）、精盐（1 克）、熟猪油（10 克）拌匀，盖在肉片上，另将鸡汤（100 克）放入一小碗中，加酱油（5 克）、精盐（0.5 克）、料酒（15 克）搅匀，浇入蒸碗，再放入姜片、葱段、八角上笼用旺火蒸约半小时后，转用小火继续蒸约一小时三十分钟，熟烂后取出，拣去姜、葱、八角，倒、过滤原汁，将肉扣入汤盘。",
       "炒锅内，放入鸡汤（100 克），加入原汁，用旺火烧沸，下入姜末、葱片、味精后搅匀，投入摊鸡蛋皮，淋芝麻油，浇入汤盘即成。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-304",
@@ -7885,7 +7342,8 @@ window.HOWTOCOOK_RECIPES = [
       "加入调味料蚝油、糖、盐、味精烧开。",
       "煮 3 分钟, 煮开后开始装盘, 盛出娃娃菜后皮蛋放在上面把汤汁浇上去就可以了"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-230",
@@ -7919,7 +7377,8 @@ window.HOWTOCOOK_RECIPES = [
       "加入熟豆油，这是为了保持其嫩滑弹的状态",
       "起锅烧水，烧开，改小火，似开非开的样子"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "soup"
   },
   {
     "id": "howtocook-189",
@@ -7958,7 +7417,8 @@ window.HOWTOCOOK_RECIPES = [
       "锅中倒入 10 ml 热油，加热到 180-200 ℃",
       "均匀撒上葱花和白芝麻，热油浇在撒料上"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-190",
@@ -7995,7 +7455,8 @@ window.HOWTOCOOK_RECIPES = [
       "**蒸制**：",
       "**装饰与完成**："
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-255",
@@ -8037,7 +7498,8 @@ window.HOWTOCOOK_RECIPES = [
       "擀成条状，切成 20 份均匀大小面团，并搓成直径约 3-3.5cm 的球状",
       "压扁面团，在手上，桌上，擀面杖上，及面团上撒上面粉，此步骤防止面团发粘"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-319",
@@ -8078,7 +7540,8 @@ window.HOWTOCOOK_RECIPES = [
       "倒入姜片等材料，翻炒 1 分钟",
       "倒入包菜翻炒后，加入 香醋、料酒、鸡精、料酒，大火继续翻炒，2 分钟 后出锅"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-36",
@@ -8113,7 +7576,8 @@ window.HOWTOCOOK_RECIPES = [
       "热锅中倒入油，小火煎至两面金黄起泡。",
       "煎好的饼依次铺入煎蛋、生菜、火腿、芝士片等配料，卷起即可。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "breakfast"
   },
   {
     "id": "howtocook-163",
@@ -8149,7 +7613,8 @@ window.HOWTOCOOK_RECIPES = [
       "放入土豆，保持翻炒，加入 2g 食用盐、5g 生抽，",
       "炒约 3 分钟，盛盘"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-147",
@@ -8192,7 +7657,8 @@ window.HOWTOCOOK_RECIPES = [
       "将牛肉铺在豆芽上，撒上香菜梗。",
       "撒上香菜叶，辣椒粉，辣椒圈。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-148",
@@ -8235,7 +7701,8 @@ window.HOWTOCOOK_RECIPES = [
       "加入 800 毫升清水（根据实际情况选择），大火烧开，转小火调味，加入食用盐 2.5g，鸡精 1.5g，1g 白砂糖提鲜，1g 胡椒粉，5g 水淀粉（根据实际情况选择）将汤汁收浓稠一点。",
       "汤汁开后，开小火将腌制好的肉片分开依次下锅，然后开中火将肉片烫熟，用锅铲轻轻推动一下避免粘连，待汤汁烧开，肉片熟后捞出放入碗中配菜上，再将原汤倒入（不超过菜品）。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-6",
@@ -8275,7 +7742,8 @@ window.HOWTOCOOK_RECIPES = [
       "炒豆瓣酱：热锅冷油（菜籽油 20ml），加入 10g 豆瓣酱，10g 豆豉（可选），加入蒜末，**中火**慢炒。",
       "汆鱼片：加入 150ml 热水，水很快开后加入腌制好的鱼片，轻轻翻动让鱼片在水中散开，加入 2g 盐和 2g 糖调味（此时可根据个人口味调整盐的用量）。水再次沸腾后即可盛盘。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "aquatic"
   },
   {
     "id": "howtocook-38",
@@ -8304,7 +7772,8 @@ window.HOWTOCOOK_RECIPES = [
       "水煮开之后转至小火，加盖继续煮 15-20 分钟，玉米煮久点没事。",
       "煮熟后沥干水分，冷却后食用。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "breakfast"
   },
   {
     "id": "howtocook-321",
@@ -8339,7 +7808,8 @@ window.HOWTOCOOK_RECIPES = [
       "加入熟松仁翻炒均匀",
       "出锅装盘"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-46",
@@ -8371,7 +7841,8 @@ window.HOWTOCOOK_RECIPES = [
       "空气炸锅 160 度 15 分钟",
       "切开即可食用"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "breakfast"
   },
   {
     "id": "howtocook-336",
@@ -8410,68 +7881,8 @@ window.HOWTOCOOK_RECIPES = [
       "转中小火，盖上锅盖焖制 8-10 分钟",
       "加入蒜切沫，出锅。"
     ],
-    "source": "HowToCook"
-  },
-  {
-    "id": "howtocook-221",
-    "name": "速冻馄饨",
-    "cuisine": "中餐",
-    "type": "素",
-    "time": 55,
-    "mode": [
-      "daily"
-    ],
-    "desc": "速冻馄饨皮薄馅嫩，汤清味鲜，是一道便捷的家常面食。主要提供碳水化合物和蛋白质，便于快速补充能量。做法简单，对新手非常友好，使用电饭煲即可完成，从烧水到出锅大约需要 55 分钟。",
-    "color": [
-      "#d9c8b4",
-      "#8c5d42"
-    ],
-    "ingredients": [
-      "一般一个人一顿可以食用 12～20 个馄饨",
-      "当所有馄饨放入电饭煲中时，能刚好没过所有馄饨的水乘以 2~3 倍的水量（一人食用的馄饨约需要 600ml 水量）"
-    ],
-    "steps": [
-      "将水倒入电饭煲中，按炖或煮的模式运行 35 分钟，此时揭开电饭煲应看到水为沸腾状态。",
-      "将速冻馄饨小心放入水中，注意不要烫伤。",
-      "放入电饭煲前可以适当用水过一下。",
-      "如果馄饨有调料包，此时可一并加入水中。",
-      "盖上电饭煲，按同样炖或煮的模式运行 20 分钟。",
-      "将所有馄饨连同能没过所有馄饨的水一同盛入碗中。",
-      "如果此前没有加入调料包，此时可按自身口味轻重加入盐、鸡精、胡椒粉、香油调味。",
-      "也可撒上 5~8 片香菜叶佐味（仅适用于对香菜味道不敏感的人）。"
-    ],
-    "source": "HowToCook"
-  },
-  {
-    "id": "howtocook-219",
-    "name": "速冻水饺",
-    "cuisine": "中餐",
-    "type": "素",
-    "time": 8,
-    "mode": [
-      "busy",
-      "daily"
-    ],
-    "desc": "这是一道源自中国的家常面食，采用市售冻饺速成，皮薄馅丰，口感鲜香。佐以醋、姜、蒜等蘸料，滋味更添层次。作为一餐，它能提供充足的蛋白质与碳水，营养饱腹。制作毫无难点，新手也能轻松上手，前后仅需大约一 刻钟。",
-    "color": [
-      "#d97745",
-      "#f7f1e9"
-    ],
-    "ingredients": [
-      "一般一个人可以食用 7～10 个水饺",
-      "一个水饺约需要本身体积两倍的水（饺子倒入锅内时，水的高度应一至两倍于饺子的高度，即饺子高度为 1，水高度则为 1~2）"
-    ],
-    "steps": [
-      "中火，将水倒入锅中，静候水煮沸。",
-      "将饺子倒入锅中。",
-      "倒入锅前可以适当用水过一下。",
-      "倒入饺子后，可以用炒菜勺子或铲子搅水，但要注意不要铲到饺子上，以避免粘锅上撕破皮或互相粘连造成粘连处夹生。",
-      "频率不需要太高，平均每 `30` 秒摇 `3` 秒，饺子浮起后不需要再做此步。",
-      "饺子浮起及水再次煮沸后，用炒菜勺子盛起一个饺子观察，如果面皮有夹生可用炒菜勺子舀入 80ml 凉水，将水降温，然后继续煮至沸腾，此间重复此观察、搅拌操作，最多加两次水就能全熟。",
-      "所有饺子浮起后（下饺子后约 8 分钟）用铲子或漏勺把饺子铲入盘或碗中，装盘后即可食用。",
-      "吃完饺子后，等锅内水温降低，将水倒掉并用洗洁精及时刷锅，不然过段时间锅内煮过的面粉会在锅壁形成黏糊糊的物质。"
-    ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-293",
@@ -8505,7 +7916,8 @@ window.HOWTOCOOK_RECIPES = [
       "取一个碗",
       "加入上一步调制的酱料"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-355",
@@ -8543,72 +7955,8 @@ window.HOWTOCOOK_RECIPES = [
       "加 5ml 生抽，10ml 陈醋，倒入剩下的一半蒜末和 2g 盐快速翻炒均匀。",
       "出锅前撒上剩余的葱花，翻匀即可装盘。"
     ],
-    "source": "HowToCook"
-  },
-  {
-    "id": "howtocook-100",
-    "name": "酸梅汤",
-    "cuisine": "中餐",
-    "type": "素",
-    "time": 40,
-    "mode": [
-      "daily"
-    ],
-    "desc": "酸梅汤是一道酸甜可口、清凉解暑的传统饮品，冰镇后饮用尤为沁人心脾。配方中的乌梅、山楂、甘草等原料有助于生津止渴、消食开胃。做法简单，新手友好，只需浸泡、熬煮和冷藏即可。制作全程包括浸泡、两次煎煮和冷藏，大约需要 6 小时以上，建议提前准备。",
-    "color": [
-      "#8c5d42",
-      "#3a2e27"
-    ],
-    "ingredients": [
-      "两升水",
-      "乌枣 25 克",
-      "乌梅 25g",
-      "黄冰糖 100 克",
-      "山楂片 30 克",
-      "甘草 2 克",
-      "陈皮 4 克",
-      "红豆蔻 1 克",
-      "干桂花 3 克"
-    ],
-    "steps": [
-      "冲洗材料（干桂花和冰糖除外）， 1.5 升水常温浸泡两小时以上（干桂花和冰糖除外）",
-      "开中大火煮沸，盖盖，转小火煮 40 分钟，为头煎",
-      "将冰糖放入盆内，再将沥好用材的头汤趁热倒入，搅拌至冰糖融化。",
-      "药材重新装回锅内再 600 毫升的水，开大火煮沸，盖盖，转中火，再煮 20 分钟为二煎",
-      "最后将二煎和冰糖水趁热混合为成品。在成品 60-70℃加入干桂花（不要超过 80℃）加盖晾凉再放入冰箱冷藏 3 小时以上。",
-      "饮用时记得将干桂花沥出。如饮茶般细啜，冰凉振齿，酸醒人、甜适度，滋味丰满而悠长"
-    ],
-    "source": "HowToCook"
-  },
-  {
-    "id": "howtocook-101",
-    "name": "酸梅汤（半成品加工）",
-    "cuisine": "中餐",
-    "type": "素",
-    "time": 18,
-    "mode": [
-      "busy",
-      "daily"
-    ],
-    "desc": "酸梅汤（半成品加工）是一道酸甜爽口的夏日消暑饮品，传统京味风格。酸梅汤本身有生津止渴、帮助消化的好处。做法极其简单，只需按顺序搅拌即可，对新手毫无难度，全程大约五分钟就能完成。",
-    "color": [
-      "#d9c8b4",
-      "#8c5d42"
-    ],
-    "ingredients": [
-      "饮用水 1177 克",
-      "酸梅晶固体饮料 120 克",
-      "方糖 9 克",
-      "北京二锅头酒 48 克"
-    ],
-    "steps": [
-      "取饮用水 1177 克。",
-      "放入酸梅晶固体饮料 60 克，使用汤匙顺时针搅拌 50 圈。",
-      "再放入剩下 60 克酸梅晶固体饮料，再次使用汤匙顺时针搅拌 50 圈。",
-      "放入 9 克的方糖，使用汤匙顺时针搅拌 100 圈。",
-      "放入北京二锅头酒 48 克，用汤匙顺时针搅拌 30 圈。"
-    ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-78",
@@ -8638,7 +7986,8 @@ window.HOWTOCOOK_RECIPES = [
       "将上述步骤得到的混合物过两遍筛网",
       "分装入合适的容器，放入冰箱冷藏 4 小时以上"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "dessert"
   },
   {
     "id": "howtocook-345",
@@ -8671,7 +8020,8 @@ window.HOWTOCOOK_RECIPES = [
       "接着不需使用筷子，而是使用铲子快速翻炒已软化的空心菜 15 - 20 秒，使之受热更均匀，撒入盐 2 g ，白糖 3 g，生抽 8 ml。",
       "继续大火翻炒 10 秒，即可出锅。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-346",
@@ -8706,7 +8056,8 @@ window.HOWTOCOOK_RECIPES = [
       "将锅中汤汁烧开。",
       "将烧好的蒜蓉汁 均匀淋在盘中的 西兰花 上。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-20",
@@ -8735,7 +8086,8 @@ window.HOWTOCOOK_RECIPES = [
       "锅中倒入热水，将盘子放入锅中，大火蒸 3 分钟",
       "烧热油，倒入虾盘中，倒入生抽"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "aquatic"
   },
   {
     "id": "howtocook-182",
@@ -8771,7 +8123,8 @@ window.HOWTOCOOK_RECIPES = [
       "锅内加入 20g 水，中火翻炒 **5 分钟** 将蒜苔炒至稍稍变软",
       "最后加入 2g 食盐，中火翻炒 **30 秒**，即可出锅装盘"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-21",
@@ -8807,37 +8160,8 @@ window.HOWTOCOOK_RECIPES = [
       "挤入柠檬汁，翻炒均匀后立即关火",
       "装盘，淋上锅中剩余酱汁"
     ],
-    "source": "HowToCook"
-  },
-  {
-    "id": "howtocook-61",
-    "name": "蒜香酱油",
-    "cuisine": "中餐",
-    "type": "素",
-    "time": 8,
-    "mode": [
-      "busy",
-      "daily"
-    ],
-    "desc": "蒜香酱油是一道蒜香浓郁、咸鲜油润的家常蘸料，常用于白切鸡、饺子等菜肴的提味。大蒜和芝麻分别具有抗菌和补充不饱和脂肪酸的作用。做法极其简单，对新手非常友好，全程只需大约 5 分钟即可完成。",
-    "color": [
-      "#d97745",
-      "#d9c8b4"
-    ],
-    "ingredients": [
-      "蒜头 2 瓣",
-      "白芝麻 5 克",
-      "花生油 15 毫升",
-      "酱油 30 毫升",
-      "蘸料碟 1 个"
-    ],
-    "steps": [
-      "拍碎蒜头",
-      "往蘸料碟中加入酱油",
-      "起锅，加入花生油，等到油温滚烫后加入拍好的蒜头，炸半分钟",
-      "半分钟后，关火，把热油倒入蘸料碟，用筷子搅拌即可"
-    ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "aquatic"
   },
   {
     "id": "howtocook-113",
@@ -8880,7 +8204,8 @@ window.HOWTOCOOK_RECIPES = [
       "加入生抽炒出香气。",
       "呛入米酒 25 ml ，水加到淹过猪肉，加入白胡椒粉、五香粉、八角、香叶、水煮蛋，沸腾后转小火卤 1 小时。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-30",
@@ -8913,39 +8238,8 @@ window.HOWTOCOOK_RECIPES = [
       "放入微波炉，1 分钟。",
       "while（太阳蛋 否 大面积成固体状） 用微波炉打(30s);"
     ],
-    "source": "HowToCook"
-  },
-  {
-    "id": "howtocook-92",
-    "name": "泰国手标红茶",
-    "cuisine": "中餐",
-    "type": "荤",
-    "time": 20,
-    "mode": [
-      "busy",
-      "daily"
-    ],
-    "desc": "# 泰国手标红茶的做法",
-    "color": [
-      "#8c5d42",
-      "#d9c8b4"
-    ],
-    "ingredients": [
-      "水(600cc)",
-      "茶粉(20g)",
-      "白糖(24g)",
-      "牛奶(18ml)",
-      "炼乳(24g)"
-    ],
-    "steps": [
-      "600cc 水大火烧开",
-      "在过滤袋中装入 20g 茶粉，开水倒入过滤袋中，过滤 20 遍",
-      "使用克称量取 24g 炼乳、24g 白糖和 18ml 牛奶放入 1000ml 以上的水壶中",
-      "将过滤好的茶水倒入水壶中搅拌，直到白糖融化",
-      "将水壶放到冰箱 4 小时以上",
-      "喝前可以加 6-8 颗冰块"
-    ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "breakfast"
   },
   {
     "id": "howtocook-260",
@@ -8976,35 +8270,8 @@ window.HOWTOCOOK_RECIPES = [
       "将易于煮熟的食材如青菜类放入锅中，适当搅拌以充分浸没，煮 2-5 分钟",
       "关火，随后加入盐、胡椒粉、香油等自己喜欢的调味料，适当搅拌即可出锅食用"
     ],
-    "source": "HowToCook"
-  },
-  {
-    "id": "howtocook-40",
-    "name": "溏心蛋",
-    "cuisine": "中餐",
-    "type": "荤",
-    "time": 15,
-    "mode": [
-      "busy",
-      "daily"
-    ],
-    "desc": "这是一道用普通电锅就能轻松做出的家常蛋料理，蛋黄呈现流动的溏心状态，口感嫩滑香醇。每颗鸡蛋提供约 6 克优质蛋白质，尤其适合健身人群补充营养。制作过程简单明了，只要掌握好加热和静置的时间，新手也能快速上手，全程仅需 大约 15 分钟。",
-    "color": [
-      "#8c5d42",
-      "#3a2e27"
-    ],
-    "ingredients": [
-      "鸡蛋 1 颗或更多（只要您的电锅装得下，不管有几颗鸡蛋都可以）",
-      "淹过鸡蛋约 2 公分的冷水"
-    ],
-    "steps": [
-      "将鸡蛋放入电锅中。鸡蛋不可互相堆叠，应皆在底部，并留有空间可以晃动",
-      "倒入淹过鸡蛋约 2 公分的冷水",
-      "开盖，使用最大功率加热至水滚起（大约 85 - 95 度，稍微滚动，不需完全沸腾）",
-      "关火，盖上盖子，让鸡蛋静置。",
-      "沥干水分，用冷水冲洗鸡蛋约 1 分钟，即可去壳食用。"
-    ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-335",
@@ -9035,7 +8302,8 @@ window.HOWTOCOOK_RECIPES = [
       "放入冰箱冷藏 10 分钟",
       "一盘糖拌西红柿就好了，营养美味，酸甜爽口，夏日解暑又解腻"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-167",
@@ -9073,7 +8341,8 @@ window.HOWTOCOOK_RECIPES = [
       "裹酱：另外拿一个锅，锅里放底油，把调好的酱汁倒进去，煮到冒泡，把炸好的里脊放进去，翻炒，让每一根都裹上酱汁。",
       "下炸好的里脊肉翻炒，关火盛出。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-12",
@@ -9113,7 +8382,8 @@ window.HOWTOCOOK_RECIPES = [
       "将盆冲洗干净，用干毛巾擦干",
       "起锅烧油，加入约 1L 的油，将油温烧至 7 成热，约 200-240 度"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "aquatic"
   },
   {
     "id": "howtocook-166",
@@ -9132,7 +8402,6 @@ window.HOWTOCOOK_RECIPES = [
     "ingredients": [
       "排骨 300 g",
       "白砂糖 30 g",
-      "食用油 300–350 ml  （油量需根据锅具大小调整，如用于深炸则以足以覆盖排骨 2/3 为准）",
       "生抽 5 ml",
       "蚝油 5 ml",
       "老抽 5 ml",
@@ -9152,37 +8421,8 @@ window.HOWTOCOOK_RECIPES = [
       "用大火将锅中液体煮沸后，加入老抽 5 ml 进行上色，并快速收汁；若排骨块较大，可转小火焖煮 5–10 分钟以便更好地入味，切勿采用中火长时间炖煮 20 分钟，以免损伤口感。",
       "起锅装盘，撒上芝麻 2 g，即可享用。"
     ],
-    "source": "HowToCook"
-  },
-  {
-    "id": "howtocook-58",
-    "name": "糖醋汁",
-    "cuisine": "中餐",
-    "type": "素",
-    "time": 10,
-    "mode": [
-      "busy",
-      "daily"
-    ],
-    "desc": "这款调味汁酸甜可口，是中餐里糖醋菜肴的经典风味来源。调制简单、比例易记，新手也能轻松上手，从备料到完成约需 10 分钟。糖分能提供能量，醋香有助于开胃解腻，让家常菜瞬间变得有滋有味。",
-    "color": [
-      "#8c5d42",
-      "#3a2e27"
-    ],
-    "ingredients": [
-      "清水(50ml)",
-      "生抽(40ml)",
-      "白糖(30g)",
-      "白醋(20ml)",
-      "料酒(10ml)"
-    ],
-    "steps": [
-      "按照比例将各调料在小碗中搅拌均匀",
-      "按不同菜肴的方式处理完毕后，将配制好的糖醋汁倒入锅中",
-      "根据各菜肴的不同，烹制 5-10 分钟",
-      "大火收汁，可增加菜的浓度、香味和光泽"
-    ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-67",
@@ -9219,7 +8459,8 @@ window.HOWTOCOOK_RECIPES = [
       "放入冰箱冷藏四个小时（心急的小伙伴可以提早拿出来）",
       "取出后在表面筛上可可粉，即可享用啦"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "dessert"
   },
   {
     "id": "howtocook-161",
@@ -9261,7 +8502,8 @@ window.HOWTOCOOK_RECIPES = [
       "猪肉剁成肉末",
       "薄荷叶、紫苏叶切碎，姜切末，葱切葱花"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-160",
@@ -9302,7 +8544,8 @@ window.HOWTOCOOK_RECIPES = [
       "继续 200 摄氏度烤 25 分钟",
       "取出即可食用"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-119",
@@ -9345,7 +8588,8 @@ window.HOWTOCOOK_RECIPES = [
       "**炒制糖色：** 热锅凉油，加入 20ml 食用油。将 10g 白糖倒入锅中，中小火不停搅拌。翻炒至白糖完全融化冒泡，并呈现红棕色的焦糖色 。",
       "**上色煎制：** 迅速加入彻底脱水的 750g 排骨，转中大火翻炒。煎制约 2-3 分钟，至排骨两面微微金黄，且均匀裹满焦糖色。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-29",
@@ -9373,7 +8617,8 @@ window.HOWTOCOOK_RECIPES = [
       "先取出一片吐司,涂满果酱再盖上另一片吐司即可",
       "用餐巾纸包一下可以边走边吃也可以吃完再出门"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "breakfast"
   },
   {
     "id": "howtocook-31",
@@ -9403,7 +8648,8 @@ window.HOWTOCOOK_RECIPES = [
       "立即放入冰水（ 0 摄氏度）终止加热（维持 30 秒）",
       "剥壳时从钝端气室处开始，沿纵轴剥离蛋膜"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "breakfast"
   },
   {
     "id": "howtocook-5",
@@ -9441,7 +8687,8 @@ window.HOWTOCOOK_RECIPES = [
       "取花生油 50mL，在小锅中加热至 190℃。",
       "将热油淋到放油葱绿的鱼片上，立刻上桌。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "aquatic"
   },
   {
     "id": "howtocook-34",
@@ -9478,7 +8725,8 @@ window.HOWTOCOOK_RECIPES = [
       "微波炉（高火）加热 **1分钟** （至蓬松蛋糕形态）",
       "取出杯子（烫手啊啊啊啊↑）并拍朋友圈就可以吃了"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "breakfast"
   },
   {
     "id": "howtocook-32",
@@ -9509,7 +8757,8 @@ window.HOWTOCOOK_RECIPES = [
       "将放好材料的碗放入微波炉中，高火加热 80 秒",
       "到达设定时间后，使用抹布垫着手取出成品"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "breakfast"
   },
   {
     "id": "howtocook-361",
@@ -9547,7 +8796,8 @@ window.HOWTOCOOK_RECIPES = [
       "小心地从微波炉中拿出碗（真的很烫）。",
       "如果选择放入酱油，则确保酱油在鸡蛋羹表面流动后能以最薄的形式沾满鸡蛋羹表面即可。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-253",
@@ -9566,8 +8816,6 @@ window.HOWTOCOOK_RECIPES = [
     ],
     "ingredients": [
       "工具",
-      "微波炉",
-      "2 个大碗（推荐微波炉专用碗）",
       "1 个小碗",
       "原料",
       "米 200 ml",
@@ -9576,7 +8824,8 @@ window.HOWTOCOOK_RECIPES = [
       "红萝卜 1 个",
       "盐",
       "油 15 ml",
-      "生抽 10 ml"
+      "生抽 10 ml",
+      "香葱 1 颗"
     ],
     "steps": [
       "将米淘洗干净后倒入 `饭碗` 内，加入 400ml 的水，**盖上盖**",
@@ -9590,7 +8839,8 @@ window.HOWTOCOOK_RECIPES = [
       "在腊肠饭上淋上叮热的生抽，撒上葱花即可",
       "多余的青菜可以沾着酱油吃"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-33",
@@ -9611,8 +8861,7 @@ window.HOWTOCOOK_RECIPES = [
       "鸡蛋 2 个（约 100g 蛋液）",
       "温水或高汤 100-120ml（蛋液体积的 1.0-1.2 倍）",
       "食盐 1g",
-      "生抽 2ml（可选）",
-      "香油 几滴（出锅用）"
+      "生抽 2ml（可选）"
     ],
     "steps": [
       "将鸡蛋打散，加入温水/高汤、盐、生抽，轻轻搅匀，尽量不要起泡。",
@@ -9622,7 +8871,8 @@ window.HOWTOCOOK_RECIPES = [
       "加热完成后取出静置 1 分钟，让余温使中心完全熟化。",
       "淋上香油，撒葱花即可食用。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "breakfast"
   },
   {
     "id": "howtocook-342",
@@ -9652,7 +8902,8 @@ window.HOWTOCOOK_RECIPES = [
       "起锅烧油，倒入莴笋叶浆汁，均匀平铺在锅面上",
       "第一面炸 120 S 后，翻面再炸 60 S 后出锅"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-68",
@@ -9693,7 +8944,8 @@ window.HOWTOCOOK_RECIPES = [
       "再次使用擀面杖擀成舌状后卷起, 从中间切开（一个变成两个）。",
       "再次使用擀面杖擀成舌状后卷起, 从中间切开（两个变成四个）。（此步骤可以按照自己的时间多擀/卷几次, 把握一份的大小就行）"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "dessert"
   },
   {
     "id": "howtocook-140",
@@ -9736,7 +8988,8 @@ window.HOWTOCOOK_RECIPES = [
       "放入冰箱，**冷冻层** 20 分钟",
       "把全部放入不是冷冻层的冰箱，然后分批**10个一批**拿出来去骨"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-351",
@@ -9773,7 +9026,8 @@ window.HOWTOCOOK_RECIPES = [
       "向锅中加入 `半熟鸡蛋`，翻炒均匀",
       "加入剩余的盐、糖（可选，如果倾向于甜味版本）、葱花（可选），翻炒均匀"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-352",
@@ -9809,7 +9063,8 @@ window.HOWTOCOOK_RECIPES = [
       "汤水重新烧开后，加入水淀粉，沿一个方向搅拌 2 圈",
       "加入鸡精、盐、香葱，30 S 后起锅"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-290",
@@ -9849,7 +9104,8 @@ window.HOWTOCOOK_RECIPES = [
       "加入西红柿块、青椒，待西红柿炒出一点汁水",
       "此时速速加入 5g 酱油和 2g 白砂糖"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-239",
@@ -9884,7 +9140,8 @@ window.HOWTOCOOK_RECIPES = [
       "待开锅后，将鸡蛋液放入，并用筷子将鸡蛋打散，放入味素和香油。",
       "等待 30 秒，关火出锅。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "soup"
   },
   {
     "id": "howtocook-187",
@@ -9914,7 +9171,8 @@ window.HOWTOCOOK_RECIPES = [
       "开锅后大火继续炒制 3-5 分钟",
       "待番茄汁呈中等粘稠程度后关火，散入葱花，盛盘"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-186",
@@ -9943,14 +9201,15 @@ window.HOWTOCOOK_RECIPES = [
       "白糖 or 冰糖",
       "酱油（千禾酿造生抽无添加），老抽",
       "黑胡椒粉（白的也行）2g",
-      "土豆两三个（看喜好，锅能盛了为准）"
+      "西红柿拳头大小中等个头两三个"
     ],
     "steps": [
       "备菜:",
       "制作",
       "炖煮"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-353",
@@ -9985,7 +9244,8 @@ window.HOWTOCOOK_RECIPES = [
       "倒入备用的鸡蛋，中火翻炒 15 秒",
       "关火，盛盘"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-298",
@@ -10027,7 +9287,8 @@ window.HOWTOCOOK_RECIPES = [
       "用虎口轻轻收拢皮子边缘，形成“花瓶”状，顶部留开口",
       "用手指轻轻压实底部，确保站立稳定"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-251",
@@ -10066,7 +9327,8 @@ window.HOWTOCOOK_RECIPES = [
       "正常煮饭模式启动，最后 10 分钟开盖快速铺入菜叶",
       "煮好后焖 5 分钟，再淋 5 g 猪油、白胡椒粉疯狂翻拌均匀"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-105",
@@ -10109,7 +9371,8 @@ window.HOWTOCOOK_RECIPES = [
       "锅清洗感觉烧热,加 60ml 的花生油",
       "油温到 60 度的时候,加一把花椒（ 30 颗）"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-199",
@@ -10150,7 +9413,8 @@ window.HOWTOCOOK_RECIPES = [
       "加入辣椒翻炒均匀（大约 1-2 分钟）",
       "加入芹菜，放入 5g 盐翻炒 1 分钟"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-198",
@@ -10188,7 +9452,8 @@ window.HOWTOCOOK_RECIPES = [
       "倒入淀粉与水的混合物勾芡，加入盐 3g，鸡精 2g，翻炒 2-3 分钟出锅。",
       "成品。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-201",
@@ -10231,7 +9496,8 @@ window.HOWTOCOOK_RECIPES = [
       "等待 20 秒会有香菇香味从锅中飘出，此时下入煸炒过的鸡腿肉，下入香菇水（全部，**本程序员认为的灵魂操作**）、糖 15ml、生抽 30ml",
       "转中火不盖盖，咕嘟 2 分钟收浓汤汁，淋入香油 5ml，撒上葱花后即可关火、装盘"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-25",
@@ -10274,7 +9540,8 @@ window.HOWTOCOOK_RECIPES = [
       "炒出佐料香味后，加入料酒，生抽，老抽，倒入热水，水量和鱼平齐或者少点",
       "此时改中大火，煮 5-10 分钟，后放入青椒断，白糖，鸡精，十三香，陈醋"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "aquatic"
   },
   {
     "id": "howtocook-200",
@@ -10304,7 +9571,8 @@ window.HOWTOCOOK_RECIPES = [
       "五花肉出锅后，装盘。",
       "将豆瓣酱抹到菜叶上，卷着五花肉即可食用"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-202",
@@ -10339,7 +9607,8 @@ window.HOWTOCOOK_RECIPES = [
       "放入鸡爪，放一点盐调味，翻炒一两分钟，再倒入鸡汤，边炒边搅动。",
       "放入鸡精提鲜，撒入葱段搅拌均匀即可出锅。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-153",
@@ -10377,7 +9646,8 @@ window.HOWTOCOOK_RECIPES = [
       "翻炒鸭肉和米粉有湿感，铲出入碗中，高压锅放水蒸 20-25 分钟",
       "出锅前撒点葱花即可享用了"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-2",
@@ -10419,7 +9689,8 @@ window.HOWTOCOOK_RECIPES = [
       "加入蚝油、老抽，翻炒几下",
       "加入食用盐、白糖、3 g 胡椒粉，炒匀"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "aquatic"
   },
   {
     "id": "howtocook-127",
@@ -10456,7 +9727,8 @@ window.HOWTOCOOK_RECIPES = [
       "放入牛里脊和芹菜，然后**大火翻炒 1 分钟**",
       "关火，撒上香菜，盛盘"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-126",
@@ -10495,7 +9767,8 @@ window.HOWTOCOOK_RECIPES = [
       "第一步：焯水",
       "第二步：炒制"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-317",
@@ -10532,7 +9805,8 @@ window.HOWTOCOOK_RECIPES = [
       "加入生抽、老抽、耗油",
       "翻炒 2 分钟即可出锅"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-125",
@@ -10573,7 +9847,8 @@ window.HOWTOCOOK_RECIPES = [
       "加入炒好的五花肉继续的翻炒均匀",
       "加入小米椒、朝天椒、葱段翻炒 40 秒"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-3",
@@ -10612,7 +9887,8 @@ window.HOWTOCOOK_RECIPES = [
       "加入啤酒，等啤酒烧开后加入生抽，盐。",
       "将小龙虾完全煮熟后出锅。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "aquatic"
   },
   {
     "id": "howtocook-128",
@@ -10646,7 +9922,8 @@ window.HOWTOCOOK_RECIPES = [
       "热锅倒油，先把肉炒好盛起",
       "姜蒜爆香，倒入豆瓣酱翻炒，到入切好的小米辣，再倒入瘦肉，翻炒一下，放点生抽、鸡精、盐、糖翻炒"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-224",
@@ -10673,7 +9950,8 @@ window.HOWTOCOOK_RECIPES = [
       "搅拌使得小米不会粘连锅底，继续用大火熬 6-10 分钟，注意用中间穿插搅拌几次。",
       "改中火、文火熬 15-20 分钟，锅盖要错开一条缝，千万不能让小米油溜掉哟，中间继续搅拌几次，不要糊锅底"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "soup"
   },
   {
     "id": "howtocook-129",
@@ -10715,7 +9993,8 @@ window.HOWTOCOOK_RECIPES = [
       "封上保鲜膜放冷藏室静置 30 分钟。",
       "将面粉、红薯粉倒入腌制好的肉中，加入鸡蛋清。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-139",
@@ -10754,7 +10033,8 @@ window.HOWTOCOOK_RECIPES = [
       "当水收至鸡肉即将露出时，将土豆放在锅表面：注意不要翻动土豆，就盖在表面，不然翻到下面容易粘锅，继续盖锅盖炖，炖一会后将大葱，菜椒和甜椒放入，继续炖。",
       "炖到汁收的差不多时可以进行翻面，将土豆与汤汁相吸，最后关火盛出。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-79",
@@ -10787,7 +10067,8 @@ window.HOWTOCOOK_RECIPES = [
       "将上述步骤混合物压入模具中，边角压实，擀面杖擀平，未满的一边用手尽量压成直边",
       "室温放凉，完全冷却后脱模，按照模具纹路切块，或切成自己喜欢的大小，撒上剩余奶粉，尽量使雪花酥每面都沾上奶粉"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "dessert"
   },
   {
     "id": "howtocook-185",
@@ -10827,7 +10108,8 @@ window.HOWTOCOOK_RECIPES = [
       "翻炒至肉眼可见鸭血均为黑色，加入盐，鸡精，香葱，（喜欢食用山胡椒油的朋友也可以在此时放入 3-6 滴山胡椒油）再次翻炒一到二次即可。",
       "出锅盛盘，上桌食用。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-42",
@@ -10860,7 +10142,8 @@ window.HOWTOCOOK_RECIPES = [
       "翻面继续加热两分钟。",
       "出锅，搭配剩下的牛奶作为早餐。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "breakfast"
   },
   {
     "id": "howtocook-256",
@@ -10901,7 +10184,8 @@ window.HOWTOCOOK_RECIPES = [
       "将午餐肉，青豆，胡萝卜，玉米粒，虾倒入锅中翻炒 1-2 分钟，装盘备用",
       "水冲一下锅，将杂物冲干净，保证锅内干净（可以有油但是不能有杂质）"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-172",
@@ -10933,7 +10217,8 @@ window.HOWTOCOOK_RECIPES = [
       "放入青椒，甜椒，大葱，以及面皮进行翻炒。",
       "翻炒均匀之后，即可出锅。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-236",
@@ -10970,7 +10255,8 @@ window.HOWTOCOOK_RECIPES = [
       "5 分钟后，加入白胡椒粉、盐，继续煮沸 5 分钟",
       "出锅之后，加入香菜、孜然粉，搅拌均匀"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "soup"
   },
   {
     "id": "howtocook-24",
@@ -11012,41 +10298,8 @@ window.HOWTOCOOK_RECIPES = [
       "开盖，放入青椒红椒块，继续煮 3-5 分钟",
       "大火收汁至汤汁浓稠，撒上葱叶段，出锅装盘"
     ],
-    "source": "HowToCook"
-  },
-  {
-    "id": "howtocook-90",
-    "name": "杨枝甘露",
-    "cuisine": "中餐",
-    "type": "荤",
-    "time": 20,
-    "mode": [
-      "busy",
-      "daily"
-    ],
-    "desc": "这是一道改良版的经典港式甜品，用奇亚籽代替西谷米，口感滑嫩又带有籽粒的细微嚼劲，芒果的香甜与葡萄柚的微酸交织，椰奶增添浓郁。富含膳食纤维、维生素 C 和优质脂肪，清爽解暑。制作非常简单，新手也能轻松完成，从备料到享用只需约 20 分钟。",
-    "color": [
-      "#6f594e",
-      "#d9c8b4"
-    ],
-    "ingredients": [
-      "奇亚籽 24g",
-      "牛奶 50ml",
-      "冰块 2 小块",
-      "芒果 1 粒",
-      "葡萄柚 1/2 粒",
-      "椰奶 150ml",
-      "切丝芒果干 （可选）",
-      "切丝柳橙干 （可选）"
-    ],
-    "steps": [
-      "奇亚籽泡牛奶 10 分钟。",
-      "泡籽之时，把半粒芒果、葡萄柚去皮切丁，放入杯中。",
-      "半粒芒果切小块放入调理机加冰块、椰奶打成泥。",
-      "倒入杯中，放上点缀材料（如有）。",
-      "一边享用一边写代码！！"
-    ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "aquatic"
   },
   {
     "id": "howtocook-326",
@@ -11076,7 +10329,8 @@ window.HOWTOCOOK_RECIPES = [
       "起锅烧油，倒入鸡蛋，一面煎炸 30-45 S ，翻面继续翻炒，反复 2-3 分钟 后散上料酒出锅",
       "鸡蛋装盘，散上葱花"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-149",
@@ -11113,7 +10367,8 @@ window.HOWTOCOOK_RECIPES = [
       "下刚盛起备用的猪肉翻炒至猪肉熟后",
       "待猪肉熟后再翻炒 1、2 分钟即可起锅"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-138",
@@ -11146,7 +10401,8 @@ window.HOWTOCOOK_RECIPES = [
       "烤好的鸡肉取出，淋上柠檬汁",
       "撒上欧芹碎即可"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-254",
@@ -11180,7 +10436,8 @@ window.HOWTOCOOK_RECIPES = [
       "加入意大利面酱，稍微搅拌一下即可",
       "把煮好的意大利面沥干水分并倒入肉酱中搅拌均匀即可（或者直接把做好的肉酱倒在意面上也行）"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-35",
@@ -11216,7 +10473,8 @@ window.HOWTOCOOK_RECIPES = [
       "关火。根据个人喜好撒上磨碎的帕马森干酪、新鲜欧芹或干辣椒碎。",
       "将平底锅直接端上桌，配以硬壳面包蘸取蛋黄与酱汁食用。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "breakfast"
   },
   {
     "id": "howtocook-241",
@@ -11249,7 +10507,8 @@ window.HOWTOCOOK_RECIPES = [
       "再次放入 5g - 10g 冰糖，用勺子搅拌 5 - 10 分钟",
       "关火，用勺子盛出"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "soup"
   },
   {
     "id": "howtocook-314",
@@ -11291,7 +10550,8 @@ window.HOWTOCOOK_RECIPES = [
       "在炒锅中倒入 30ml 食用油，中火加热 10 秒",
       "放入切碎的洋葱，翻炒至*洋葱变成金棕色*（约 5-7 分钟）"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-248",
@@ -11333,7 +10593,8 @@ window.HOWTOCOOK_RECIPES = [
       "放置在温暖处发酵 **至少 1 小时**，直至*面团膨胀至约两倍大*",
       "将发酵好的面团取出，轻揉排气"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-249",
@@ -11375,47 +10636,8 @@ window.HOWTOCOOK_RECIPES = [
       "在大锅中烧开 2000ml 水",
       "加入月桂叶、小豆蔻、丁香、肉桂棒、八角和盐 10g"
     ],
-    "source": "HowToCook"
-  },
-  {
-    "id": "howtocook-86",
-    "name": "印度奶茶",
-    "cuisine": "中餐",
-    "type": "荤",
-    "time": 10,
-    "mode": [
-      "busy",
-      "daily"
-    ],
-    "desc": "印度奶茶是一道充满异域风情的家常饮品，以红茶、牛奶和多种香料现煮而成，口感浓郁顺滑，带有生姜、豆蔻、肉桂交织的辛香暖意。牛奶提供优质蛋白和钙质，香料则有助于暖身驱寒、促进消化。制作过程简单直观，对新手友好，从备料到入口只需大约 10 分钟。",
-    "color": [
-      "#8c5d42",
-      "#d9c8b4"
-    ],
-    "ingredients": [
-      "水 120ml",
-      "全脂牛奶 120ml",
-      "红茶 8g（约 2 茶匙）",
-      "生姜 5g（约 1cm 一块），拍碎",
-      "绿色小豆蔻 2 颗，拍开",
-      "肉桂棒 1 小段（约 2cm）",
-      "丁香 2 颗",
-      "黑胡椒粒 2 颗，拍碎",
-      "糖 10-15g（根据个人口味调整）"
-    ],
-    "steps": [
-      "将生姜拍碎（不用切太碎，拍开即可释放姜汁）",
-      "将小豆蔻用刀背拍开，露出里面的籽",
-      "将黑胡椒粒拍碎",
-      "在小奶锅中倒入 120ml 水",
-      "放入拍碎的生姜、小豆蔻、肉桂棒、丁香、黑胡椒粒",
-      "大火煮沸后转小火，**煮 2 分钟**，让香料的味道充分释出",
-      "加入红茶 8g，继续小火**煮 2 分钟**，直至*茶汤颜色变深*",
-      "倒入全脂牛奶 120ml",
-      "中火加热，**注意观察**，当奶茶开始*冒泡上升*时立即转小火（牛奶极易溢出）",
-      "小火**煮 2-3 分钟**，期间可以将锅提起倒回（反复提拉 3-4 次），使茶汤与牛奶充分融合"
-    ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-313",
@@ -11457,7 +10679,8 @@ window.HOWTOCOOK_RECIPES = [
       "翻炒 1 分钟，使香料与蔬菜融合",
       "放入土豆块，翻炒 2 分钟使土豆表面裹上香料"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-76",
@@ -11492,7 +10715,8 @@ window.HOWTOCOOK_RECIPES = [
       "用刷子蘸取剩余的 20g 鸡蛋液，刷在司康表面",
       "烤箱预热 180 度，烤制 27 分钟"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "dessert"
   },
   {
     "id": "howtocook-300",
@@ -11534,7 +10758,8 @@ window.HOWTOCOOK_RECIPES = [
       "加入切碎的番茄，翻炒至*番茄完全软烂出油*（约 5 分钟）",
       "加入姜黄粉 3g、红辣椒粉 5g、香菜粉 8g、孜然粉 5g、盐 6g"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-325",
@@ -11570,7 +10795,8 @@ window.HOWTOCOOK_RECIPES = [
       "油热倒入鸡蛋，等鸡蛋凝固之后铲成大块，倒入蒜沫、小米辣沫、倒入糖醋料汁",
       "大火收汁、快出锅时加入葱段即可"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-7",
@@ -11607,77 +10833,8 @@ window.HOWTOCOOK_RECIPES = [
       "完成",
       "开吃✅"
     ],
-    "source": "HowToCook"
-  },
-  {
-    "id": "howtocook-54",
-    "name": "油泼辣子",
-    "cuisine": "中餐",
-    "type": "素",
-    "time": 10,
-    "mode": [
-      "busy",
-      "daily"
-    ],
-    "desc": "一道香辣扑鼻的陕西风味调味料，红油润泽，芝麻蒜香交织，入口辣而不燥、回味绵长。辣椒富含维生素 C 与辣椒素，能增进食欲、暖身驱寒。制作过程需掌握油温，对新手稍有挑战，但按部就班即可成功。全程约 10 分钟完成，是家常拌菜拌面的点睛之笔。",
-    "color": [
-      "#6f594e",
-      "#d9c8b4"
-    ],
-    "ingredients": [
-      "蒜头 1 个",
-      "干辣椒面 100 克",
-      "盐 5 克",
-      "熟白芝麻 15 克",
-      "小米椒 1 个",
-      "花生油 150 毫升 （可用菜籽油替换）",
-      "五香粉 10 克（可选）",
-      "草寇 1 个（可选）",
-      "小葱 3-5 根（可选）",
-      "其他配料：八角(1)、花椒（20-50 粒都可，看个人口味）、香叶（2-3 片）、白芷（2-3 片）、姜片（大拇指粗细的姜切片）（可选）",
-      "糖 30 克",
-      "白醋 5 ml（大概就是小铁勺子的量）"
-    ],
-    "steps": [
-      "拿出蒜头掰 2 个`小蒜头`去皮",
-      "拿出砧板剁碎`小蒜头`、`小米椒`",
-      "拿出碗倒入`花生油`",
-      "油热放入`其他配料`和`小葱`,等到香料变焦，捞出扔掉",
-      "拿出铁锅将碗内的油放入加热 2 分钟（菜籽油烧至冒烟）",
-      "此时是空碗",
-      "往空碗加入`干辣椒面`、`白芝麻`、`蒜末`、`小米椒`、`盐`、`五香粉`、`草寇`作为\"调料\"",
-      "关火将油温冷却至 `210` 摄氏度",
-      "将锅内热油倒入碗内并用勺子搅拌即可（可以在 `165` 摄氏度时加入同样\"调料\"的碗最后进行混合进行增辣）",
-      "倒入热油稍微搅拌后放入白醋，此时会重新沸腾。继续进行搅拌，白醋增香。"
-    ],
-    "source": "HowToCook"
-  },
-  {
-    "id": "howtocook-55",
-    "name": "油酥",
-    "cuisine": "中餐",
-    "type": "素",
-    "time": 8,
-    "mode": [
-      "busy",
-      "daily"
-    ],
-    "desc": "这是一道中式面点配料，常用于烙饼，能让成品层次分明、外酥里软。主要提供碳水化合物和脂肪，为身体补充能量。做法十分简单，新手友好，预计只需 3 分钟就能调好。",
-    "color": [
-      "#d97745",
-      "#d9c8b4"
-    ],
-    "ingredients": [
-      "油 = （要烙饼的张数 * 10ml）",
-      "盐 = （要烙饼的张数 / 2）g",
-      "面粉 = （要烙饼的张数 / 0.13）g"
-    ],
-    "steps": [
-      "面粉盛小碗里，加入盐",
-      "加入 200 度的热油",
-      "用筷子将其搅拌成无固状物体的糊状。"
-    ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "aquatic"
   },
   {
     "id": "howtocook-204",
@@ -11715,7 +10872,8 @@ window.HOWTOCOOK_RECIPES = [
       "锅中倒入 15-30ml 油，放入豆瓣酱、葱白、姜、蒜炒香，然后倒入肉沫翻炒均匀。",
       "加入 80-150ml 清水（水面预计茄子八成高度为准），倒入茄子、倒入料汁，爆炒入味收汁。最后放入葱翻炒均匀，就可以起锅了。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-203",
@@ -11757,7 +10915,8 @@ window.HOWTOCOOK_RECIPES = [
       "将锅烧热，加入 15ml 油。",
       "向锅内倒入准备好的腌肉，快速滑散至变白，盛出备用。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-229",
@@ -11798,7 +10957,8 @@ window.HOWTOCOOK_RECIPES = [
       "先下入玉米，放入胡椒粉，盖盖小火炖二十分钟，然后放入胡萝卜，盖盖继续小火炖四十分钟",
       "调味很简单，出锅前三分钟，除了盐什么都不用放，最后撒上一把小葱花即可"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "soup"
   },
   {
     "id": "howtocook-75",
@@ -11837,42 +10997,8 @@ window.HOWTOCOOK_RECIPES = [
       "包好后再均匀撒 2g 手粉防粘",
       "重复以上两步直至原材料用光"
     ],
-    "source": "HowToCook"
-  },
-  {
-    "id": "howtocook-56",
-    "name": "炸串酱料",
-    "cuisine": "中餐",
-    "type": "荤",
-    "time": 10,
-    "mode": [
-      "busy",
-      "daily"
-    ],
-    "desc": "# 炸串酱料的做法",
-    "color": [
-      "#8c5d42",
-      "#d9c8b4"
-    ],
-    "ingredients": [
-      "干辣椒面 60 克",
-      "孜然粉 20 克",
-      "胡椒粉 10 克",
-      "五香粉 15 克",
-      "食盐 20 克",
-      "花椒粉 15 克",
-      "鸡精 8 克",
-      "十三香 5 克",
-      "麻辣鲜 5 克",
-      "白芝麻 30 克"
-    ],
-    "steps": [
-      "所有原料在容器内混合，搅拌均匀。",
-      "锅里烧热油，油的用量以在容器内没过所有原材料为佳。",
-      "分三次淋入热油，每次 1/3，同时搅拌。",
-      "最后放入香油 10ml，生抽 10ml，花椒油 10ml，蚝油 10ml。"
-    ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "dessert"
   },
   {
     "id": "howtocook-269",
@@ -11906,38 +11032,8 @@ window.HOWTOCOOK_RECIPES = [
       "立即控水捞出，盛入干净的碗中。",
       "取第 3 步炸酱，倒入碗中，拌匀。然后取第 1 步菜码，倒入碗中，拌匀。"
     ],
-    "source": "HowToCook"
-  },
-  {
-    "id": "howtocook-215",
-    "name": "炸薯条",
-    "cuisine": "中餐",
-    "type": "素",
-    "time": 25,
-    "mode": [
-      "daily"
-    ],
-    "desc": "炸薯条外酥里软，金黄咸香，属于广受欢迎的快餐小食。土豆提供碳水化合物和膳食纤维，但油炸或空气炸制后热量较高。使用半成品薯条和空气炸锅，操作简单，新手也能轻松上手。从预热到出锅，大约需要 25 分钟。",
-    "color": [
-      "#d9c8b4",
-      "#8c5d42"
-    ],
-    "ingredients": [
-      "作为主食，1 人 1 顿 400g（以半成品为准）",
-      "作为小食，1 人 1 顿 1/4 主食质量+-50g"
-    ],
-    "steps": [
-      "开封大分量半成品薯条注意开口要小，可以有效减少长久储藏下薯条表面结霜。",
-      "插电，200℃预热 5 分钟。",
-      "预热的目的是为了确保放入食材的时候锅内温度已经处于烹饪所需温度。",
-      "注意，预热完再拿出薯条，不应等薯条软化后再炸制。",
-      "取出薯条放入空气炸锅，200℃20 分钟。",
-      "取出薯条的时候注意半成品薯条已经有油，所以要异步去做客户端内刀斯林的话需要使用夹持工具。",
-      "5~10 分钟时可以拿出锅体晃动使薯条受热均匀也防止粘连。",
-      "10 分钟~15 分钟时，拿出锅体，往已经干了的薯条表面喷 1 层面积为薯条表面积 2/3 的油。",
-      "喜欢脆薯条的，取出后拿着锅体跳舞让空气经过薯条表面后装盘；喜欢软薯条的直接装盘。配合蘸酱或浇上酱汁更佳。"
-    ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-69",
@@ -11973,45 +11069,8 @@ window.HOWTOCOOK_RECIPES = [
       "向碗中倒入一半的面包糠，奶糊裹上后取出，备用",
       "在一个新碗中打入鸡蛋，搅匀，备用"
     ],
-    "source": "HowToCook"
-  },
-  {
-    "id": "howtocook-104",
-    "name": "长岛冰茶",
-    "cuisine": "中餐",
-    "type": "素",
-    "time": 8,
-    "mode": [
-      "busy",
-      "daily"
-    ],
-    "desc": "# 长岛冰茶的做法",
-    "color": [
-      "#8c5d42",
-      "#d9c8b4"
-    ],
-    "ingredients": [
-      "金酒 15ml",
-      "龙舌兰酒 15ml",
-      "伏特加 15ml",
-      "白朗姆酒 15ml",
-      "橙味甜酒 15ml",
-      "柠檬汁 30ml",
-      "枫糖浆 20ml",
-      "可乐 75ml",
-      "柠檬 1 个",
-      "冰块 100 克"
-    ],
-    "steps": [
-      "柠檬对半切，挤出 30ml 柠檬汁至杯中；",
-      "依次向杯中加入：",
-      "向杯中缓慢倒入 20ml 枫糖浆，边倒边搅拌；",
-      "向杯中加入 75ml 可乐；",
-      "向杯中加入冰块直至满杯；",
-      "轻轻搅拌 20 秒；",
-      "开始享用."
-    ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "dessert"
   },
   {
     "id": "howtocook-273",
@@ -12053,32 +11112,8 @@ window.HOWTOCOOK_RECIPES = [
       "热锅放油 15 ml 放入拍碎的大蒜爆香",
       "放入鸡腿中小火煎至两面金黄，如果感觉锅中太干，补 5-10 ml 油"
     ],
-    "source": "HowToCook"
-  },
-  {
-    "id": "howtocook-62",
-    "name": "蔗糖糖浆",
-    "cuisine": "中餐",
-    "type": "素",
-    "time": 18,
-    "mode": [
-      "busy",
-      "daily"
-    ],
-    "desc": "自制饮料糖浆，按 1：1 比例将白砂糖与水混合溶解，方便控制冷饮甜度，是调饮的基础配方。富含碳水化合物，能快速补充能量。做法极其简单，对新手非常友好，仅需几分钟即可完成，冷藏可保存一周。",
-    "color": [
-      "#8c5d42",
-      "#d9c8b4"
-    ],
-    "ingredients": [
-      "水 100 克",
-      "白砂糖 100 克"
-    ],
-    "steps": [
-      "将称好的白砂糖的饮用水于容器混匀",
-      "容器封盖放冰箱冷藏"
-    ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-49",
@@ -12097,8 +11132,6 @@ window.HOWTOCOOK_RECIPES = [
     ],
     "ingredients": [
       "冷冻花卷 5 个（女生分量 3 个即可）（可以在超市、各种买菜平台购买）",
-      "圆碟子，直径 28cm",
-      "蒸架，直径 20cm",
       "水 400ml"
     ],
     "steps": [
@@ -12110,7 +11143,8 @@ window.HOWTOCOOK_RECIPES = [
       "开盖用手感受花卷的表面温度，如果不够热，就继续盖上盖子加热，否则就可以关火出锅。",
       "碟子取出放凉至 50 度即可食用"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "breakfast"
   },
   {
     "id": "howtocook-286",
@@ -12153,7 +11187,8 @@ window.HOWTOCOOK_RECIPES = [
       "蒸锅加入 1000ml 水，烧开上汽后，将面条摊平在笼屉上放入锅中，蒸 15 分钟",
       "面条蒸熟后取出，用筷子和无情铁手扒拉散开在案板上，室温冷却"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-48",
@@ -12182,7 +11217,8 @@ window.HOWTOCOOK_RECIPES = [
       "使用锡纸包裹盛蛋液的碗（或用盘子盖住），置入提前带盖并加入大约 3cm 深度水的锅中",
       "中火烧至水开，转最小的火继续蒸 4 分钟"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "breakfast"
   },
   {
     "id": "howtocook-362",
@@ -12217,7 +11253,8 @@ window.HOWTOCOOK_RECIPES = [
       "打开蒸箱 （注意：蒸箱在开启时会有蒸气瞬间喷出，注意缓慢开启）",
       "出锅（可加入生抽调味）"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "vegetable_dish"
   },
   {
     "id": "howtocook-271",
@@ -12247,7 +11284,8 @@ window.HOWTOCOOK_RECIPES = [
       "做饼：面擀成长方形，抹上调好的油酥，从一头卷起，切成 7 个面剂子，对折，用虎口收拢即可，先沾水再沾白芝麻，擀成小圆饼",
       "烙饼：将电饼铛预热，倒入凉油（锅底铺满油），将擀好的饼放入电饼铛中，将饼的上方也刷点油，涂抹均匀盖上盖子，选大饼档,听到叮的一声出锅即可"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-142",
@@ -12289,7 +11327,8 @@ window.HOWTOCOOK_RECIPES = [
       "捞出羊腩，放入准备好的冷水盆中放凉，使其更有嚼劲",
       "锅烧热后放入冷油，放入 4 - 5 片姜片、洋葱/红葱头、葱白段、7 - 8 瓣蒜瓣进行爆香"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-245",
@@ -12330,7 +11369,8 @@ window.HOWTOCOOK_RECIPES = [
       "将胡萝卜末加入肉沫中一同翻炒，直至油被染为金黄色（这是为了萃取胡萝卜的风味）。",
       "关火。冷却 2 分钟。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-228",
@@ -12358,7 +11398,8 @@ window.HOWTOCOOK_RECIPES = [
       "水烧开后，在沸腾状态下快速倒入盛有鸡蛋的碗中。",
       "放入白糖。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "soup"
   },
   {
     "id": "howtocook-158",
@@ -12388,7 +11429,8 @@ window.HOWTOCOOK_RECIPES = [
       "再加入盐 8g、味精 10g、鸡精 15g、生抽 50ml、老抽 20ml 调味后，倒入盘中，将葱姜，八角拣出，晾凉至果冻状",
       "放冰箱冷藏即可，食用时，切成小块或者厚片"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-159",
@@ -12429,7 +11471,8 @@ window.HOWTOCOOK_RECIPES = [
       "等待 1.5 ～ 2 小时，直至五花肉软烂 （可以用筷子轻松扎穿）",
       "掀开锅盖，开大火收汤，翻动锅中食材直至锅中剩余水分只覆盖锅底，转小火，准备调味。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-275",
@@ -12462,7 +11505,8 @@ window.HOWTOCOOK_RECIPES = [
       "撒上葱花和猪油渣",
       "搅拌均匀"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-278",
@@ -12491,7 +11535,8 @@ window.HOWTOCOOK_RECIPES = [
       "关火，静置 5 分钟",
       "Enjoy :)"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-274",
@@ -12509,9 +11554,7 @@ window.HOWTOCOOK_RECIPES = [
       "#3a2e27"
     ],
     "ingredients": [
-      "单人，能支撑一个成年人不饥饿状态约 3 至 4 小时。",
       "泡面 1 包",
-      "水 550ml-1000ml，根据锅的情况。以能完整将泡面浸入其中为准。",
       "鸡蛋 1 个"
     ],
     "steps": [
@@ -12523,7 +11566,8 @@ window.HOWTOCOOK_RECIPES = [
       "去壳鸡蛋，加入锅中",
       "等待约 3 至 4 分钟，即可"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "staple"
   },
   {
     "id": "howtocook-143",
@@ -12565,7 +11609,8 @@ window.HOWTOCOOK_RECIPES = [
       "中小火，下入牛腩，炒至牛肉上色",
       "大火，沿锅边淋入碗 6（酒），快速翻炒，炒至牛肉表面略微焦褐"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-123",
@@ -12602,7 +11647,8 @@ window.HOWTOCOOK_RECIPES = [
       "然后下入青椒丝，断生后放盐",
       "大🔥炒 1 分钟后关火再翻炒 30 秒保证受热均匀即可出锅"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-150",
@@ -12635,7 +11681,8 @@ window.HOWTOCOOK_RECIPES = [
       "取一张小薄面饼平铺，抹上 3 - 4g 混合酱料",
       "放上烤好的肉片和 1 - 2 段大葱，卷起即可食用"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   },
   {
     "id": "howtocook-234",
@@ -12664,7 +11711,8 @@ window.HOWTOCOOK_RECIPES = [
       "撒上葱花，转小火 20 秒。",
       "关火，出锅前放入几滴香油，也有的会放入一点虾皮，味道也不错。"
     ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "soup"
   },
   {
     "id": "howtocook-195",
@@ -12702,70 +11750,7 @@ window.HOWTOCOOK_RECIPES = [
       "准备一个小碗，加入蒜末、香醋、白砂糖、鱼露、番茄酱、葱花、芝麻搅拌均匀，倒入 5 ml 热油",
       "将汤汁浇灌入排骨，在充分搅拌后倒入盘中"
     ],
-    "source": "HowToCook"
-  },
-  {
-    "id": "howtocook-82",
-    "name": "B52轰炸机",
-    "cuisine": "中餐",
-    "type": "素",
-    "time": 8,
-    "mode": [
-      "busy",
-      "daily"
-    ],
-    "desc": "# B52轰炸机的做法",
-    "color": [
-      "#8c5d42",
-      "#3a2e27"
-    ],
-    "ingredients": [
-      "甘露咖啡酒 10ml",
-      "爱尔兰百利甜酒 10ml",
-      "蓝天原味伏特加 10ml"
-    ],
-    "steps": [
-      "在利口酒杯的最底层倒入甘露咖啡酒到 1/3 处。(10ml)",
-      "顺着吧勺缓缓倒入爱尔兰百利甜酒，也是 1/3 处 (10ml)。注意要慢，保证层次分明。（太快甜酒会和咖啡混合）",
-      "最后在上层倒入蓝天原味伏特加 （10ml)",
-      "用打火机热一下杯口",
-      "最后一步点火： 看到淡蓝色的小火苗了吗？"
-    ],
-    "source": "HowToCook"
-  },
-  {
-    "id": "howtocook-83",
-    "name": "Mojito莫吉托",
-    "cuisine": "中餐",
-    "type": "素",
-    "time": 30,
-    "mode": [
-      "daily"
-    ],
-    "desc": "# Mojito莫吉托的做法",
-    "color": [
-      "#d9c8b4",
-      "#8c5d42"
-    ],
-    "ingredients": [
-      "一块青柠（切成两个半块）",
-      "五珠薄荷叶",
-      "糖浆 20ml",
-      "金色朗姆酒 45ml",
-      "蓝天原味伏特加 10ml"
-    ],
-    "steps": [
-      "将切成半块的青柠之一切成小块，放入海波杯，随后用研杵将其捣出汁；",
-      "用 3-4 珠薄荷叶沿着杯口涂抹，随后将其放入杯中；",
-      "加入 糖浆 20ml；",
-      "加入 金色朗姆酒 45ml；",
-      "将剩下的半块青柠压出汁水放入杯中；",
-      "轻轻搅拌，使砂糖/糖浆处于半融合状态；",
-      "将打碎的冰块放入杯中，直到占杯中 3/4；",
-      "加入冰镇苏打水直到刚好淹没碎冰；",
-      "旋转搅拌半分钟；",
-      "使用碎冰将海波杯补满；"
-    ],
-    "source": "HowToCook"
+    "source": "HowToCook",
+    "sourceCategory": "meat_dish"
   }
 ];

@@ -102,7 +102,7 @@ const recipeBlueprints = {
     colors: ["#d97745", "#8c5d42", "#d9c8b4", "#6f594e"],
     proteins: ["鸡胸肉", "鸡腿肉", "牛肉片", "虾仁", "猪里脊", "鸡蛋", "豆腐", "杏鲍菇", "腐竹", "毛豆"],
     vegetables: ["番茄", "黄瓜", "青椒", "西兰花", "香菇", "土豆", "茄子", "胡萝卜", "菠菜", "包菜"],
-    methods: ["快炒", "盖饭", "汤面", "焖饭", "拌面", "蒸蛋", "炖汤", "煎饼", "砂锅", "凉拌"],
+    methods: ["快炒", "盖饭", "汤面", "焖饭", "拌面", "蒸蛋", "煎饼", "凉拌"],
     sauces: ["生抽", "蚝油", "豆瓣酱", "黑胡椒", "蒜蓉酱", "番茄酱", "陈醋", "芝麻酱"],
     staples: ["米饭", "面条", "杂粮饭", "馒头片"],
     aromatics: ["葱花", "姜丝", "蒜末"],
@@ -155,17 +155,17 @@ function buildRecipeCatalog(targetCount, extraRecipes = []) {
     const cuisine = cuisinesToBuild[index % cuisinesToBuild.length];
     const blueprint = recipeBlueprints[cuisine];
     const protein = pick(blueprint.proteins, Math.floor(index / 2) + index);
-    const vegetable = pick(blueprint.vegetables, index * 2 + cuisine.length);
+    const vegetable = pickDistinct(blueprint.vegetables, index * 2 + cuisine.length, protein);
     const method = pick(blueprint.methods, Math.floor(index / 3) + index);
-    const sauce = pick(blueprint.sauces, index + 5);
-    const staple = pick(blueprint.staples, Math.floor(index / 5));
+    const sauce = sauceForMethod(method, cuisine, blueprint, index);
+    const staple = stapleForMethod(method, cuisine, blueprint, index);
     const aromatic = pick(blueprint.aromatics, index);
     const variant = pick(variants, Math.floor(index / 17) + index);
     const type = isVegetarianProtein(protein) ? "素" : "荤";
     const time = 12 + ((index * 7) % 24);
     const mode = time <= 20 ? ["busy", "daily"] : ["daily"];
-    const baseName = formatRecipeName(protein, vegetable, method, staple, type, variant);
-    const name = usedNames.has(baseName) ? `${baseName} 第${catalog.length + 1}款` : baseName;
+    const baseName = formatRecipeName(protein, vegetable, method, type, variant);
+    const name = uniqueRecipeName(baseName, usedNames, variant);
 
     catalog.push({
       id: `generated-${catalog.length + 1}`,
@@ -192,19 +192,68 @@ function pick(items, index) {
   return items[index % items.length];
 }
 
+function pickDistinct(items, index, avoid) {
+  for (let offset = 0; offset < items.length; offset += 1) {
+    const item = pick(items, index + offset);
+    if (item !== avoid) {
+      return item;
+    }
+  }
+  return pick(items, index);
+}
+
 function isVegetarianProtein(protein) {
   return ["鸡蛋", "豆腐", "嫩豆腐", "杏鲍菇", "香菇", "腐竹", "毛豆", "年糕", "蘑菇", "鹰嘴豆"].includes(protein);
 }
 
-function formatRecipeName(protein, vegetable, method, staple, type, variant) {
+function stapleForMethod(method, cuisine, blueprint, index) {
+  if (method.includes("乌冬")) return "乌冬面";
+  if (method.includes("荞麦")) return "荞麦面";
+  if (method.includes("河粉") || method.includes("粉")) return cuisine === "泰餐" ? "河粉" : "米粉";
+  if (method.includes("年糕")) return "年糕";
+  if (method.includes("紫菜卷")) return "紫菜饭";
+  if (method.includes("饭") || method.includes("丼") || method.includes("便当")) return "米饭";
+  if (method.includes("面")) return pick(["面条", "拉面", "米粉"], index);
+  if (method.includes("饼")) return "面粉";
+  return "米饭";
+}
+
+function sauceForMethod(method, cuisine, blueprint, index) {
+  if (method.includes("咖喱")) return cuisine === "日餐" ? "日式咖喱块" : "咖喱酱";
+  if (method.includes("味噌")) return "味噌";
+  if (method.includes("照烧")) return "照烧汁";
+  if (method.includes("泡菜") || method.includes("辣炒") || method.includes("拌饭")) return cuisine === "韩餐" ? "韩式辣酱" : "生抽";
+  if (method.includes("罗勒") || method.includes("冬阴功") || method.includes("酸辣")) return "鱼露或生抽";
+  if (method.includes("炒河粉")) return "鱼露和花生碎";
+  if (method.includes("凉拌") || method.includes("冷拌")) return cuisine === "泰餐" ? "青柠汁" : "芝麻酱";
+  if (method.includes("汤")) return cuisine === "日餐" ? "味噌" : "盐";
+  if (method.includes("煮物")) return "生抽和味淋";
+  if (method.includes("快炒") || method.includes("盖饭") || method.includes("焖饭")) return "生抽";
+  return pick(blueprint.sauces, index);
+}
+
+function uniqueRecipeName(baseName, usedNames, variant) {
+  if (!usedNames.has(baseName)) {
+    return baseName;
+  }
+  const cleanName = baseName.replace(`（${variant}）`, "");
+  const alternative = `${cleanName}家常版`;
+  if (!usedNames.has(alternative)) {
+    return alternative;
+  }
+  return `${cleanName}改良版`;
+}
+
+function formatRecipeName(protein, vegetable, method, type, variant) {
   const suffix = `（${variant}）`;
+  const main = type === "素" ? `${vegetable}${protein}` : `${protein}${vegetable}`;
   if (type === "素") {
-    return `${vegetable}${protein}${method}${suffix}`;
+    return `${main}${method}${suffix}`;
   }
   if (method.includes("饭") || method.includes("面") || method.includes("锅") || method.includes("汤")) {
-    return `${vegetable}${protein}${method}${suffix}`;
+    return `${main}${method}${suffix}`;
   }
-  return `${protein}${vegetable}${method}${staple === "米饭" ? "" : staple}${suffix}`;
+  return `${main}${method}${suffix}`;
 }
 
 function buildDescription(cuisine, type, time, method) {
@@ -418,8 +467,16 @@ function getModeRecipes() {
   return recipes.filter((recipe) => recipe.mode.includes(state.mode));
 }
 
+function getRecommendationPool() {
+  const modeRecipes = getModeRecipes();
+  const reliableRecipes = modeRecipes.filter((recipe) => !recipe.id.startsWith("generated-"));
+  const meatCount = reliableRecipes.filter((recipe) => recipe.type === "荤").length;
+  const vegCount = reliableRecipes.filter((recipe) => recipe.type === "素").length;
+  return meatCount >= 7 && vegCount >= 7 ? reliableRecipes : modeRecipes;
+}
+
 function getWeekPlan() {
-  const pool = getModeRecipes();
+  const pool = getRecommendationPool();
   const usedIds = new Set();
   const usedCuisineCounts = {};
   return weekLabels.map((label, dayIndex) => {
@@ -561,6 +618,8 @@ function createRecipeCard(recipe, recommendationLabel = "") {
   }
   if (recipe.source) {
     addTag(tagRow, "开源真实菜谱", "source");
+  } else if (recipe.id.startsWith("generated-")) {
+    addTag(tagRow, "灵感组合", "source");
   }
   recipe.mode.forEach((mode) => addTag(tagRow, mode === "busy" ? "繁忙可做" : "日常"));
 
