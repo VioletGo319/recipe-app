@@ -1,0 +1,16 @@
+{
+  "name": "期末周食谱",
+  "short_name": "期末食谱",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#f6f3ec",
+  "theme_color": "#2f7d68",
+  "description": "中餐、韩餐、日餐、泰餐的期末周快手食谱推荐。",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
