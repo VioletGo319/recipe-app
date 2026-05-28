@@ -1,0 +1,502 @@
+const seedRecipes = [
+  {
+    id: "tomato-egg",
+    name: "番茄炒蛋盖饭",
+    cuisine: "中餐",
+    type: "素",
+    time: 15,
+    mode: ["busy", "daily"],
+    desc: "酸甜下饭，蛋白质和主食都在线，最适合复习到脑袋发空的时候。",
+    color: ["#c8483e", "#e8b64d"],
+    ingredients: ["番茄 2 个", "鸡蛋 2 个", "米饭 1 碗", "葱花", "盐", "少量糖"],
+    steps: ["鸡蛋打散炒至凝固后盛出。", "番茄切块下锅炒出汁，加盐和少量糖。", "倒回鸡蛋翻匀，盖在热米饭上。"],
+  },
+  {
+    id: "chicken-cucumber",
+    name: "黄瓜鸡丁",
+    cuisine: "中餐",
+    type: "荤",
+    time: 20,
+    mode: ["busy", "daily"],
+    desc: "清爽不油腻，鸡胸肉补蛋白，黄瓜增加脆感。",
+    color: ["#3d936f", "#c9a94f"],
+    ingredients: ["鸡胸肉 180g", "黄瓜 1 根", "蒜末", "生抽", "淀粉", "黑胡椒"],
+    steps: ["鸡胸肉切丁，用生抽、淀粉、黑胡椒抓匀。", "热锅炒鸡丁至变色。", "加入黄瓜丁和蒜末快炒 2 分钟。"],
+  },
+  {
+    id: "kimchi-tofu",
+    name: "泡菜豆腐汤",
+    cuisine: "韩餐",
+    type: "素",
+    time: 18,
+    mode: ["busy", "daily"],
+    desc: "一锅完成，热乎开胃，搭配米饭就是完整一餐。",
+    color: ["#b7332e", "#f2d7a0"],
+    ingredients: ["韩式泡菜 120g", "嫩豆腐 1 盒", "金针菇", "鸡蛋 1 个", "韩式辣酱", "米饭"],
+    steps: ["泡菜下锅炒香，加水和韩式辣酱煮开。", "放入豆腐和金针菇煮 5 分钟。", "打入鸡蛋，关火焖到半熟。"],
+  },
+  {
+    id: "beef-bibimbap",
+    name: "牛肉拌饭",
+    cuisine: "韩餐",
+    type: "荤",
+    time: 25,
+    mode: ["daily"],
+    desc: "蔬菜、肉、米饭一碗齐，适合稍微有时间的晚上。",
+    color: ["#8f3f2c", "#2f7d68"],
+    ingredients: ["肥牛片 150g", "菠菜", "胡萝卜", "豆芽", "鸡蛋", "拌饭酱", "米饭"],
+    steps: ["蔬菜分别焯熟或快炒。", "肥牛片用生抽和蒜末炒熟。", "米饭铺底，摆上配菜、牛肉、煎蛋和拌饭酱。"],
+  },
+  {
+    id: "oyakodon",
+    name: "亲子丼",
+    cuisine: "日餐",
+    type: "荤",
+    time: 20,
+    mode: ["busy", "daily"],
+    desc: "鸡肉和鸡蛋都很温和，适合压力大但还想吃热饭的午餐。",
+    color: ["#d8a13b", "#8fb6c8"],
+    ingredients: ["鸡腿肉 180g", "鸡蛋 2 个", "洋葱半个", "生抽", "味淋或少量糖", "米饭"],
+    steps: ["洋葱切丝，鸡肉切块。", "锅中加生抽、味淋和水，煮洋葱与鸡肉。", "淋入蛋液，半凝固后盖在米饭上。"],
+  },
+  {
+    id: "miso-udon",
+    name: "味噌蔬菜乌冬",
+    cuisine: "日餐",
+    type: "素",
+    time: 15,
+    mode: ["busy", "daily"],
+    desc: "汤面式快手餐，蔬菜可以直接用冷冻混合菜。",
+    color: ["#3a6c91", "#e4c46a"],
+    ingredients: ["乌冬面 1 包", "味噌 1 勺", "香菇", "青菜", "玉米粒", "海苔碎"],
+    steps: ["水煮开后放香菇和青菜。", "下乌冬面煮散。", "关小火化开味噌，撒上海苔碎。"],
+  },
+  {
+    id: "thai-basil-chicken",
+    name: "泰式罗勒鸡肉饭",
+    cuisine: "泰餐",
+    type: "荤",
+    time: 18,
+    mode: ["busy", "daily"],
+    desc: "香气很足，十几分钟就能从低电量切到能继续复习。",
+    color: ["#2f7d68", "#bb4137"],
+    ingredients: ["鸡肉末 180g", "罗勒或九层塔", "蒜末", "小米辣", "鱼露或生抽", "米饭", "鸡蛋"],
+    steps: ["蒜末和小米辣爆香。", "加入鸡肉末炒散，用鱼露或生抽调味。", "放罗勒翻匀，配米饭和煎蛋。"],
+  },
+  {
+    id: "thai-curry-veg",
+    name: "泰式咖喱蔬菜",
+    cuisine: "泰餐",
+    type: "素",
+    time: 28,
+    mode: ["daily"],
+    desc: "椰香浓郁，适合一次多煮一点，第二天带饭也好吃。",
+    color: ["#d49a2f", "#4d8c72"],
+    ingredients: ["土豆", "胡萝卜", "西兰花", "椰奶", "黄咖喱酱", "米饭"],
+    steps: ["土豆和胡萝卜切块煮到半熟。", "锅中加入咖喱酱和椰奶煮开。", "放入蔬菜煮软，配米饭。"],
+  },
+];
+
+const recipeBlueprints = {
+  "中餐": {
+    colors: ["#c8483e", "#2f7d68", "#d49a2f", "#3a6c91"],
+    proteins: ["鸡胸肉", "鸡腿肉", "牛肉片", "虾仁", "猪里脊", "鸡蛋", "豆腐", "杏鲍菇", "腐竹", "毛豆"],
+    vegetables: ["番茄", "黄瓜", "青椒", "西兰花", "香菇", "土豆", "茄子", "胡萝卜", "菠菜", "包菜"],
+    methods: ["快炒", "盖饭", "汤面", "焖饭", "拌面", "蒸蛋", "炖汤", "煎饼", "砂锅", "凉拌"],
+    sauces: ["生抽", "蚝油", "豆瓣酱", "黑胡椒", "蒜蓉酱", "番茄酱", "陈醋", "芝麻酱"],
+    staples: ["米饭", "面条", "杂粮饭", "馒头片"],
+    aromatics: ["葱花", "姜丝", "蒜末"],
+  },
+  "韩餐": {
+    colors: ["#b7332e", "#f2d7a0", "#2f7d68", "#8f3f2c"],
+    proteins: ["肥牛片", "鸡腿肉", "鸡蛋", "嫩豆腐", "虾仁", "午餐肉", "金枪鱼", "豆腐", "杏鲍菇", "年糕"],
+    vegetables: ["泡菜", "豆芽", "菠菜", "西葫芦", "香菇", "胡萝卜", "洋葱", "海带芽", "包菜", "金针菇"],
+    methods: ["拌饭", "泡菜锅", "煎饼", "炒年糕", "汤饭", "石锅饭", "冷拌面", "紫菜卷", "辣炒", "豆腐汤"],
+    sauces: ["韩式辣酱", "泡菜汁", "芝麻油", "蒜蓉酱油", "蜂蜜辣酱", "大酱", "海苔碎", "熟芝麻"],
+    staples: ["米饭", "年糕", "拉面", "紫菜饭"],
+    aromatics: ["蒜末", "葱段", "白芝麻"],
+  },
+  "日餐": {
+    colors: ["#d8a13b", "#8fb6c8", "#3a6c91", "#e4c46a"],
+    proteins: ["鸡腿肉", "三文鱼", "虾仁", "鸡蛋", "豆腐", "肥牛片", "金枪鱼", "鳕鱼", "毛豆", "香菇"],
+    vegetables: ["洋葱", "海带芽", "菠菜", "玉米粒", "香菇", "卷心菜", "胡萝卜", "秋葵", "西兰花", "南瓜"],
+    methods: ["照烧饭", "味噌汤", "乌冬", "荞麦面", "茶泡饭", "咖喱饭", "玉子烧", "饭团", "煮物", "便当"],
+    sauces: ["味噌", "生抽", "味淋或糖", "日式咖喱块", "照烧汁", "海苔碎", "芝麻酱", "柚子醋"],
+    staples: ["米饭", "乌冬面", "荞麦面", "饭团"],
+    aromatics: ["葱花", "海苔碎", "白芝麻"],
+  },
+  "泰餐": {
+    colors: ["#2f7d68", "#bb4137", "#d49a2f", "#4d8c72"],
+    proteins: ["鸡肉末", "虾仁", "鸡腿肉", "牛肉片", "豆腐", "鸡蛋", "鱼片", "猪肉末", "蘑菇", "鹰嘴豆"],
+    vegetables: ["罗勒", "青椒", "洋葱", "豆角", "胡萝卜", "西兰花", "番茄", "南瓜", "空心菜", "蘑菇"],
+    methods: ["罗勒饭", "黄咖喱", "绿咖喱", "冬阴功汤", "凉拌粉", "炒河粉", "椰奶汤", "辣炒", "咖喱面", "酸辣饭"],
+    sauces: ["鱼露或生抽", "黄咖喱酱", "绿咖喱酱", "椰奶", "青柠汁", "甜辣酱", "小米辣", "花生酱"],
+    staples: ["米饭", "河粉", "米粉", "藜麦饭"],
+    aromatics: ["蒜末", "小米辣", "青柠"],
+  },
+};
+
+const recipes = buildRecipeCatalog(500);
+
+function buildRecipeCatalog(targetCount) {
+  const catalog = [...seedRecipes];
+  const usedNames = new Set(catalog.map((recipe) => recipe.name));
+  const cuisinesToBuild = ["中餐", "韩餐", "日餐", "泰餐"];
+  const variants = ["期末快手版", "少油版", "高蛋白版", "清爽版", "便当版", "夜宵版", "一锅版", "省洗碗版"];
+  let index = 0;
+  let safety = 0;
+
+  while (catalog.length < targetCount) {
+    if (safety > targetCount * 50) {
+      throw new Error("菜谱生成数量不足，请增加食材或变体。");
+    }
+
+    const cuisine = cuisinesToBuild[index % cuisinesToBuild.length];
+    const blueprint = recipeBlueprints[cuisine];
+    const protein = pick(blueprint.proteins, Math.floor(index / 2) + index);
+    const vegetable = pick(blueprint.vegetables, index * 2 + cuisine.length);
+    const method = pick(blueprint.methods, Math.floor(index / 3) + index);
+    const sauce = pick(blueprint.sauces, index + 5);
+    const staple = pick(blueprint.staples, Math.floor(index / 5));
+    const aromatic = pick(blueprint.aromatics, index);
+    const variant = pick(variants, Math.floor(index / 17) + index);
+    const type = isVegetarianProtein(protein) ? "素" : "荤";
+    const time = 12 + ((index * 7) % 24);
+    const mode = time <= 20 ? ["busy", "daily"] : ["daily"];
+    const baseName = formatRecipeName(protein, vegetable, method, staple, type, variant);
+    const name = usedNames.has(baseName) ? `${baseName} 第${catalog.length + 1}款` : baseName;
+
+    catalog.push({
+      id: `generated-${catalog.length + 1}`,
+      name,
+      cuisine,
+      type,
+      time,
+      mode,
+      desc: buildDescription(cuisine, type, time, method),
+      color: [pick(blueprint.colors, index), pick(blueprint.colors, index + 1)],
+      ingredients: buildIngredients(protein, vegetable, sauce, staple, aromatic, type),
+      steps: buildSteps(cuisine, protein, vegetable, method, sauce, staple, aromatic, type, time),
+    });
+    usedNames.add(name);
+
+    index += 1;
+    safety += 1;
+  }
+
+  return catalog;
+}
+
+function pick(items, index) {
+  return items[index % items.length];
+}
+
+function isVegetarianProtein(protein) {
+  return ["鸡蛋", "豆腐", "嫩豆腐", "杏鲍菇", "香菇", "腐竹", "毛豆", "年糕", "蘑菇", "鹰嘴豆"].includes(protein);
+}
+
+function formatRecipeName(protein, vegetable, method, staple, type, variant) {
+  const suffix = `（${variant}）`;
+  if (type === "素") {
+    return `${vegetable}${protein}${method}${suffix}`;
+  }
+  if (method.includes("饭") || method.includes("面") || method.includes("锅") || method.includes("汤")) {
+    return `${vegetable}${protein}${method}${suffix}`;
+  }
+  return `${protein}${vegetable}${method}${staple === "米饭" ? "" : staple}${suffix}`;
+}
+
+function buildDescription(cuisine, type, time, method) {
+  const speed = time <= 20 ? "快手省心" : "更适合日常慢慢做";
+  const balance = type === "荤" ? "补足蛋白质" : "蔬菜和清爽感更足";
+  return `${cuisine}${method}，${speed}，${balance}，适合期末周按精力选择。`;
+}
+
+function buildIngredients(protein, vegetable, sauce, staple, aromatic, type) {
+  const proteinAmount = type === "荤" ? `${protein} 180g` : `${protein} 1 份`;
+  return [proteinAmount, `${vegetable} 1 份`, `${staple} 1 份`, sauce, aromatic, "盐或糖少量"];
+}
+
+function buildSteps(cuisine, protein, vegetable, method, sauce, staple, aromatic, type, time) {
+  const prep = type === "荤" ? `${protein}切小块，用${sauce}简单抓匀。` : `${protein}和${vegetable}切成容易入口的大小。`;
+  const cook = time <= 20 ? `热锅放${aromatic}，加入${protein}和${vegetable}快速翻炒。` : `先放${aromatic}炒香，再加入${protein}和${vegetable}小火煮到入味。`;
+  const finish = method.includes("汤")
+    ? `加水或高汤煮开，配${staple}一起吃。`
+    : `用${sauce}调味，搭配${staple}装盘。`;
+  const note = cuisine === "泰餐" ? "最后挤一点青柠会更清爽。" : "出锅前尝味道，按自己的咸淡调整。";
+  return [prep, cook, finish, note];
+}
+
+const cuisines = ["全部", "中餐", "韩餐", "日餐", "泰餐"];
+let state = {
+  mode: "busy",
+  cuisine: "全部",
+  search: "",
+  shuffle: 0,
+};
+
+const modeCopy = {
+  busy: "繁忙模式会优先展示 20 分钟内完成、步骤少、洗碗少的菜。",
+  daily: "日常模式会加入更完整的炖煮、拌饭和咖喱，适合稍微放松一点的饭点。",
+};
+
+const shoppingGroups = {
+  "蛋白质": ["鸡蛋 12 个", "鸡胸或鸡腿肉 600g", "肥牛片 300g", "嫩豆腐 2 盒", "鸡肉末 300g"],
+  "蔬菜": ["番茄 5 个", "黄瓜 2 根", "洋葱 3 个", "胡萝卜 4 根", "青菜 2 把", "西兰花 1 颗", "金针菇或香菇"],
+  "主食": ["大米", "乌冬面 2 包", "可冷冻米饭盒", "面条或挂面"],
+  "调味": ["生抽", "韩式辣酱", "泡菜", "味噌", "黄咖喱酱", "椰奶", "鱼露或替代生抽"],
+  "备考救急": ["冷冻混合蔬菜", "海苔碎", "即食汤包", "小米辣", "葱姜蒜"],
+};
+
+const cuisineFilterContainers = document.querySelectorAll("[data-cuisine-filters]");
+const recipeGrid = document.querySelector("#recipeGrid");
+const recommendations = document.querySelector("#recommendations");
+const shoppingList = document.querySelector("#shoppingList");
+const template = document.querySelector("#recipeCardTemplate");
+const modeCopyEl = document.querySelector("#modeCopy");
+const searchInput = document.querySelector("#searchInput");
+const libraryPanel = document.querySelector("#recipeLibrary");
+const libraryOverlay = document.querySelector("#libraryOverlay");
+const libraryToggle = document.querySelector("#libraryToggle");
+const libraryClose = document.querySelector("#libraryClose");
+const weekLabels = ["今天", "明天", "后天", "第 4 天", "第 5 天", "第 6 天", "第 7 天"];
+
+function init() {
+  renderCuisineFilters();
+  renderShoppingList();
+  bindEvents();
+  render();
+}
+
+function bindEvents() {
+  document.querySelectorAll("[data-mode]").forEach((button) => {
+    button.addEventListener("click", () => {
+      state.mode = button.dataset.mode;
+      state.shuffle = 0;
+      document.querySelectorAll("[data-mode]").forEach((item) => item.classList.toggle("active", item === button));
+      render();
+    });
+  });
+
+  searchInput.addEventListener("input", (event) => {
+    state.search = event.target.value.trim();
+    renderRecipes();
+  });
+
+  document.querySelector("#shuffleBtn").addEventListener("click", () => {
+    state.shuffle += 1;
+    renderRecommendations();
+  });
+
+  document.querySelectorAll("[data-open-library]").forEach((button) => {
+    button.addEventListener("click", openLibrary);
+  });
+
+  libraryToggle.addEventListener("click", () => {
+    const isOpen = libraryPanel.classList.contains("open");
+    if (isOpen) {
+      closeLibrary();
+    } else {
+      openLibrary();
+    }
+  });
+
+  libraryClose.addEventListener("click", closeLibrary);
+  libraryOverlay.addEventListener("click", closeLibrary);
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") {
+      closeLibrary();
+    }
+  });
+
+  document.querySelector("#copyListBtn").addEventListener("click", async () => {
+    const text = Object.entries(shoppingGroups)
+      .map(([group, items]) => `${group}\n${items.map((item) => `- ${item}`).join("\n")}`)
+      .join("\n\n");
+    const copied = await copyText(text);
+    document.querySelector("#copyListBtn").textContent = copied ? "已复制" : "请手动复制";
+    setTimeout(() => {
+      document.querySelector("#copyListBtn").textContent = "复制清单";
+    }, 1400);
+  });
+}
+
+function render() {
+  modeCopyEl.textContent = modeCopy[state.mode];
+  renderCuisineFilters();
+  renderRecommendations();
+  renderRecipes();
+  renderStats();
+}
+
+function renderCuisineFilters() {
+  cuisineFilterContainers.forEach((container) => {
+    container.innerHTML = "";
+    cuisines.forEach((cuisine) => {
+      const count = cuisine === "全部" ? recipes.length : recipes.filter((recipe) => recipe.cuisine === cuisine).length;
+      const button = document.createElement("button");
+      button.className = `filter-button ${state.cuisine === cuisine ? "active" : ""}`;
+      button.type = "button";
+      button.innerHTML = `<span>${cuisine}</span><strong>${count}</strong>`;
+      button.addEventListener("click", () => {
+        state.cuisine = cuisine;
+        render();
+      });
+      container.appendChild(button);
+    });
+  });
+}
+
+function getVisibleRecipes() {
+  const query = state.search.toLowerCase();
+  return recipes.filter((recipe) => {
+    const cuisineMatch = state.cuisine === "全部" || recipe.cuisine === state.cuisine;
+    const searchText = [recipe.name, recipe.cuisine, recipe.type, recipe.desc, ...recipe.ingredients].join(" ").toLowerCase();
+    return cuisineMatch && (!query || searchText.includes(query));
+  });
+}
+
+function getModeRecipes() {
+  return recipes.filter((recipe) => recipe.mode.includes(state.mode));
+}
+
+function renderRecommendations() {
+  recommendations.innerHTML = "";
+  const pool = getModeRecipes();
+  const meat = pool.filter((recipe) => recipe.type === "荤");
+  const veg = pool.filter((recipe) => recipe.type === "素");
+
+  weekLabels.forEach((label, dayIndex) => {
+    const dayCard = document.createElement("article");
+    dayCard.className = "day-card";
+
+    const heading = document.createElement("div");
+    heading.className = "day-heading";
+    heading.innerHTML = `<span>${label}</span><strong>两道 · 荤素搭配</strong>`;
+    dayCard.appendChild(heading);
+
+    const dayMeals = document.createElement("div");
+    dayMeals.className = "day-meals";
+    const picks = [
+      meat[(state.shuffle + dayIndex * 3) % meat.length],
+      veg[(state.shuffle + dayIndex * 3 + 1) % veg.length],
+    ].filter(Boolean);
+
+    picks.forEach((recipe) => dayMeals.appendChild(createRecipeCard(recipe, label)));
+    dayCard.appendChild(dayMeals);
+    recommendations.appendChild(dayCard);
+  });
+}
+
+function renderRecipes() {
+  recipeGrid.innerHTML = "";
+  const visibleRecipes = getVisibleRecipes();
+  visibleRecipes.forEach((recipe) => recipeGrid.appendChild(createRecipeCard(recipe)));
+  if (!visibleRecipes.length) {
+    const empty = document.createElement("p");
+    empty.className = "empty-state";
+    empty.textContent = "没有找到对应菜谱，换个关键词试试。";
+    recipeGrid.appendChild(empty);
+  }
+}
+
+function createRecipeCard(recipe, recommendationLabel = "") {
+  const node = template.content.firstElementChild.cloneNode(true);
+  node.querySelector(".recipe-art").style.background = `
+    radial-gradient(circle at 24% 34%, rgba(255,255,255,.92) 0 10%, transparent 11%),
+    radial-gradient(circle at 74% 42%, rgba(255,255,255,.78) 0 8%, transparent 9%),
+    linear-gradient(135deg, ${recipe.color[0]}, ${recipe.color[1]})
+  `;
+  const metaLabel = recommendationLabel ? `${recommendationLabel}推荐` : "菜谱";
+  node.querySelector(".recipe-meta").textContent = `${recipe.cuisine} · ${recipe.time} 分钟 · ${metaLabel}`;
+  node.querySelector("h3").textContent = recipe.name;
+  node.querySelector(".recipe-desc").textContent = recipe.desc;
+
+  const tagRow = node.querySelector(".tag-row");
+  addTag(tagRow, recipe.type, recipe.type === "荤" ? "meat" : "veg");
+  addTag(tagRow, recipe.time <= 20 ? "快手" : "慢一点", recipe.time <= 20 ? "fast" : "");
+  recipe.mode.forEach((mode) => addTag(tagRow, mode === "busy" ? "繁忙可做" : "日常"));
+
+  const ingredients = node.querySelector(".ingredients");
+  recipe.ingredients.forEach((item) => {
+    const li = document.createElement("li");
+    li.textContent = item;
+    ingredients.appendChild(li);
+  });
+
+  const steps = node.querySelector(".steps");
+  recipe.steps.forEach((item) => {
+    const li = document.createElement("li");
+    li.textContent = item;
+    steps.appendChild(li);
+  });
+  return node;
+}
+
+function addTag(parent, text, variant = "") {
+  const span = document.createElement("span");
+  span.className = `tag ${variant}`;
+  span.textContent = text;
+  parent.appendChild(span);
+}
+
+function renderShoppingList() {
+  shoppingList.innerHTML = "";
+  Object.entries(shoppingGroups).forEach(([group, items]) => {
+    const card = document.createElement("article");
+    card.className = "shopping-card";
+    card.innerHTML = `<h3>${group}</h3><ul>${items.map((item) => `<li>${item}</li>`).join("")}</ul>`;
+    shoppingList.appendChild(card);
+  });
+}
+
+function renderStats() {
+  const weekPool = getModeRecipes();
+  document.querySelector("#meatCount").textContent = weekPool.filter((recipe) => recipe.type === "荤").length;
+  document.querySelector("#vegCount").textContent = weekPool.filter((recipe) => recipe.type === "素").length;
+  document.querySelector("#quickCount").textContent = weekPool.filter((recipe) => recipe.time <= 20).length;
+}
+
+function openLibrary() {
+  libraryPanel.classList.add("open");
+  libraryPanel.setAttribute("aria-hidden", "false");
+  libraryOverlay.hidden = false;
+  libraryToggle.setAttribute("aria-expanded", "true");
+  document.body.classList.add("library-open");
+}
+
+function closeLibrary() {
+  libraryPanel.classList.remove("open");
+  libraryPanel.setAttribute("aria-hidden", "true");
+  libraryOverlay.hidden = true;
+  libraryToggle.setAttribute("aria-expanded", "false");
+  document.body.classList.remove("library-open");
+}
+
+async function copyText(text) {
+  if (navigator.clipboard?.writeText) {
+    try {
+      await navigator.clipboard.writeText(text);
+      return true;
+    } catch (error) {
+      return fallbackCopy(text);
+    }
+  }
+  return fallbackCopy(text);
+}
+
+function fallbackCopy(text) {
+  const textarea = document.createElement("textarea");
+  textarea.value = text;
+  textarea.setAttribute("readonly", "");
+  textarea.style.position = "fixed";
+  textarea.style.opacity = "0";
+  document.body.appendChild(textarea);
+  textarea.select();
+  const copied = document.execCommand("copy");
+  textarea.remove();
+  return copied;
+}
+
+init();
